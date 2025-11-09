@@ -1,0 +1,581 @@
+Album,Track,Track_ID,Danceability,Loudness,Energy,Speechiness,Acousticness,Instrumentalness,Liveness,Valence,Tempo,Mode,Genres,Duration (ms),Popularity,Artist
+The Past Is Still Alive,Alibi,3d2oXlbjVmk9Zb37m1Y5t4,0.635,-8.509,0.549,0.0264,0.644,1.44e-05,0.131,0.829,114.002,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",168706,0,Hurray For The Riff Raff
+The Past Is Still Alive,Buffalo,53rkbaT7JNKy3GOiUfnpxg,0.711,-9.65,0.394,0.0487,0.808,0.000103,0.165,0.526,79.988,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",222773,0,Hurray For The Riff Raff
+The Past Is Still Alive,Hawkmoon,4LbT4vgs0uYQHT3NZn9GD1,0.536,-7.478,0.703,0.0331,0.121,0.00169,0.115,0.552,131.97,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",222342,0,Hurray For The Riff Raff
+The Past Is Still Alive,Colossus of Roads,5GkAZaFVxglGUibNf2G6bh,0.523,-11.418,0.458,0.0915,0.777,7.55e-06,0.0919,0.452,147.032,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",165978,0,Hurray For The Riff Raff
+The Past Is Still Alive,Snake Plant (The Past Is Still Alive),72bZcr8VENGCe5KbQ9mBVF,0.62,-8.49,0.745,0.0759,0.668,0.000609,0.107,0.655,145.283,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",247998,0,Hurray For The Riff Raff
+The Past Is Still Alive,Vetiver,5edDloELNk837lAFsckVLG,0.534,-8.38,0.627,0.0251,0.00622,2.05e-05,0.098,0.604,95.026,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",232886,0,Hurray For The Riff Raff
+The Past Is Still Alive,Hourglass,4lFXLNFRuanhFTSG9A4VBX,0.625,-12.217,0.224,0.0268,0.867,0.0,0.0933,0.187,97.958,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",170489,0,Hurray For The Riff Raff
+The Past Is Still Alive,Dynamo,6uSK4dI9jyTWbVvJagdQFv,0.681,-9.927,0.427,0.0316,0.756,6.48e-05,0.105,0.759,116.919,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",187910,0,Hurray For The Riff Raff
+The Past Is Still Alive,The World Is Dangerous,1ACtpCTXgHjkwj0s7QUeHN,0.62,-12.216,0.233,0.0343,0.918,8.46e-05,0.117,0.244,106.776,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",225632,0,Hurray For The Riff Raff
+The Past Is Still Alive,Ogallala,3A4vNxleji3xNd7m963B7r,0.562,-8.414,0.468,0.0322,0.549,0.0116,0.0925,0.339,120.013,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",299288,0,Hurray For The Riff Raff
+The Past Is Still Alive,Kiko Forever,6t07DEjoPBACx2Vjn5kNHk,0.654,-16.2,0.194,0.369,0.988,0.000343,0.374,0.577,76.081,1,"['alternative country', 'chamber pop', 'folk', 'new americana', 'new orleans americana', 'queer country', 'stomp and holler']",62133,0,Hurray For The Riff Raff
+Saturn,Saturn,1bjeWoagtHmUKputLVyDxQ,0.411,-6.834,0.619,0.0368,0.62,0.0,0.11,0.337,177.937,1,"['pop', 'r&b', 'rap']",186192,0,SZA
+Saturn,Saturn - Live,0KiE48vGMjJPschn1WxWMn,0.461,-6.189,0.526,0.0341,0.574,0.0,0.204,0.418,178.187,1,"['pop', 'r&b', 'rap']",181903,0,SZA
+Saturn,Saturn - Sped Up,6HCRvVvTrW0gXGOW8cbkqw,0.615,-6.141,0.726,0.0339,0.541,0.0,0.197,0.441,104.255,1,"['pop', 'r&b', 'rap']",159315,0,SZA
+Saturn,Saturn - Acapella,0sRLrnu82NLgnsdxb6uMYi,0.359,-10.876,0.228,0.0316,0.83,0.0,0.439,0.508,174.962,1,"['pop', 'r&b', 'rap']",186192,0,SZA
+Saturn,Saturn - Instrumental,4h5GKVTg1Vbz1yCIYgO3yH,0.593,-11.327,0.548,0.0317,0.21,0.855,0.0959,0.511,89.108,1,"['pop', 'r&b', 'rap']",186192,0,SZA
+Love On,Love On,2fB5YRuD88drKpCXQOAk03,0.756,-6.237,0.529,0.0368,0.183,2.32e-06,0.0791,0.524,115.987,1,"['pop', 'post-teen pop']",181650,0,Selena Gomez
+Drown,Drown,5qxOeTyWa0JAst5fqdrqgu,0.606,-5.337,0.58,0.0389,0.382,2.37e-06,0.665,0.34,136.989,0,"['dance pop', 'pop']",260120,0,Justin Timberlake
+Me Before You,Me Before You,0ap1L5LS0igd0zs4erqmT3,0.519,-13.188,0.46,0.0447,0.895,0.327,0.106,0.266,174.053,1,"['indie pop', 'indie poptimism', 'modern rock', 'pov: indie']",203520,0,Bleachers
+Me Before You,Tiny Moves,654KMXrl5vMeWP1O1Hw0xN,0.688,-8.254,0.65,0.0538,0.334,0.0541,0.148,0.917,155.99,1,"['indie pop', 'indie poptimism', 'modern rock', 'pov: indie']",228382,0,Bleachers
+Me Before You,Alma Mater,3IWDJwbhnnGzh5c8eYOzdy,0.721,-11.738,0.385,0.0383,0.494,0.134,0.109,0.355,107.972,1,"['indie pop', 'indie poptimism', 'modern rock', 'pov: indie']",210111,0,Bleachers
+Me Before You,Modern Girl,0DjxVL5T7bMYAMGHjmxRBI,0.624,-6.771,0.818,0.0618,0.0487,0.0,0.123,0.889,150.022,1,"['indie pop', 'indie poptimism', 'modern rock', 'pov: indie']",223100,0,Bleachers
+Old Days,Old Days,7gM0bjWc2LpgZTihy4U18P,0.606,-9.668,0.603,0.512,0.193,0.0,0.107,0.573,80.441,1,"['chicago drill', 'chicago rap', 'drill', 'hip hop', 'rap', 'trap']",195313,0,Lil Durk
+Holy Smokes,Holy Smokes,1kMWJ16W3Yk3hyNmaM7jfQ,0.462,-7.908,0.569,0.0321,0.509,0.0,0.12,0.432,95.117,1,"['contemporary country', 'modern country pop']",195158,0,Bailey Zimmerman
+Himothy,Himothy,00p23Uw776hxaIGNWL9S1Y,0.78,-6.039,0.687,0.244,0.0949,8.7e-05,0.286,0.246,143.931,1,"['atl hip hop', 'melodic rap', 'rap', 'trap']",159749,0,Quavo
+Loss Of Life,Loss Of Life (part 2),1p4CTJkITmH6usnUIQhN84,0.241,-10.343,0.664,0.04,0.941,0.133,0.405,0.288,72.254,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",118893,26,MGMT
+Loss Of Life,Mother Nature,2oneWrwEcphxoHzOUyod7e,0.425,-5.493,0.738,0.0301,0.149,5.32e-05,0.0618,0.434,81.455,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",236427,25,MGMT
+Loss Of Life,Dancing In Babylon (feat. Christine and the Queens),6c4IBaa5opgDKC5mVQEauZ,0.509,-6.683,0.852,0.0647,0.156,0.146,0.931,0.271,129.809,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",292093,27,MGMT
+Loss Of Life,People In The Streets,2IxhaFpj0pMwL7Z3hatWWi,0.585,-7.032,0.739,0.0394,0.278,0.000168,0.618,0.335,134.03,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",336973,25,MGMT
+Loss Of Life,Bubblegum Dog,2HKeYp5ccEPccqN2ZJTEud,0.482,-3.374,0.915,0.0466,0.0679,0.000523,0.117,0.243,139.995,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",261760,22,MGMT
+Loss Of Life,Nothing To Declare,0Bk6aJZrxihrnZEotFlfze,0.474,-5.531,0.816,0.031,0.346,0.253,0.137,0.679,84.98,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",213080,21,MGMT
+Loss Of Life,Nothing Changes,1QyJXTWxF7iIfOfh84fH0G,0.529,-6.092,0.677,0.0307,0.095,0.000651,0.0755,0.303,122.012,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",395093,23,MGMT
+Loss Of Life,Phradie’s Song,2UuI2okwblkK4pBOJ9JX2F,0.168,-8.339,0.603,0.0355,0.0961,0.225,0.0821,0.209,70.955,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",294120,22,MGMT
+Loss Of Life,I Wish I Was Joking,4h67NXAHScoCkIynO6fOMz,0.48,-7.384,0.601,0.0318,0.0829,0.177,0.128,0.209,133.097,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",226307,21,MGMT
+Loss Of Life,Loss Of Life,6Cx35YvicjQ7EnRUPQMaxg,0.288,-6.799,0.504,0.0301,0.349,0.00366,0.109,0.271,140.127,1,"['alternative rock', 'indie rock', 'indietronica', 'modern rock', 'rock']",338653,21,MGMT
+I Will,I Will,27sKtH0PZpASkN8H3ZJOQf,0.731,-4.843,0.734,0.154,0.236,4.7e-05,0.381,0.742,87.996,0,"['melodic drill', 'r&drill']",149500,54,Central Cee
+Shampoo,Shampoo,2yrEBYkFqRcT65jRXnIICU,0.825,-4.977,0.7,0.4,0.177,0.0,0.111,0.565,175.965,0,"['florida drill', 'florida rap', 'melodic rap', 'miami hip hop', 'rap', 'trap', 'trap latino']",131213,0,Kodak Black
+Mustang,Mustang,5y1kheWw8d3DHl8bv5aEE8,0.537,-3.734,0.837,0.0335,0.0915,5.3e-05,0.219,0.503,139.99,1,"['modern rock', 'rock']",194732,53,Kings of Leon
+Mac & Cheese 5,Dirty Bronx Intro,0FrWTsfaMNu6ExwYSDOvdq,0.383,-7.69,0.501,0.182,0.0296,0.0,0.201,0.0733,168.027,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",211144,18,French Montana
+Mac & Cheese 5,Talk To Me,53FRw50zZta2JRtxctUaRk,0.56,-7.518,0.646,0.0718,0.0215,0.0,0.162,0.0753,156.967,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",195550,18,French Montana
+Mac & Cheese 5,Stand United,1LcPq1JuXvI0MRo8l9lgdZ,0.46,-2.648,0.954,0.474,0.0224,0.0,0.567,0.398,168.186,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",163972,26,French Montana
+Mac & Cheese 5,Splash Brothers,2yZHSt4vcKH9k1FWikO4LB,0.713,-5.545,0.656,0.427,0.163,0.0,0.237,0.698,88.796,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",221864,21,French Montana
+Mac & Cheese 5,Okay,7aL51Oe4h8Mk8GPJHfDzZB,0.865,-4.952,0.687,0.17,0.0849,0.0,0.145,0.284,123.065,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",192195,19,French Montana
+Mac & Cheese 5,Casino Life 3,32zDh6HMAp8ffcxJXggCcO,0.533,-5.231,0.854,0.166,0.00403,0.0,0.313,0.309,82.0,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",153614,16,French Montana
+Mac & Cheese 5,Where They At,6imvV0Qnsvi94rx1AatykZ,0.51,-5.322,0.627,0.315,0.0131,1.59e-06,0.358,0.534,162.45,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",173862,29,French Montana
+Mac & Cheese 5,Skit,7bPSsujk8wKrvjhgjH3Mvs,0.667,-8.189,0.543,0.775,0.968,0.0,0.205,0.709,123.058,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",87268,13,French Montana
+Mac & Cheese 5,Too Fun,2vg7glr5QyeFPRES12Exx4,0.685,-5.097,0.8,0.297,0.00384,0.0,0.342,0.559,118.117,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",207458,16,French Montana
+Mac & Cheese 5,Facts,49a4vBS5u7LM9HUEEnRkpn,0.905,-3.84,0.855,0.166,0.0714,0.0,0.143,0.855,112.992,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",135975,14,French Montana
+Mac & Cheese 5,Praise God,5jJQi8kGgcnLiwFZdxvTBF,0.679,-4.987,0.615,0.0641,0.00144,0.0,0.233,0.173,81.998,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",194720,20,French Montana
+Mac & Cheese 5,Money Ain't A Thing,46JdWbIn4Pqz5MnRELOjSX,0.512,-3.771,0.782,0.264,0.294,0.0,0.125,0.669,130.567,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",193541,17,French Montana
+Mac & Cheese 5,Goals,02Tv2Vowd6Dh2ctsY8CGv8,0.643,-6.892,0.531,0.161,0.273,0.0,0.115,0.544,105.592,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",217358,20,French Montana
+Mac & Cheese 5,Other Side,60oJN0u6AecgLk4loW7zFX,0.696,-10.684,0.48,0.347,0.042,0.0,0.491,0.592,91.965,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",130447,12,French Montana
+Mac & Cheese 5,Fake Friends,2wZk2RXbyIIivAi88SZgez,0.649,-9.375,0.436,0.255,0.0471,3.82e-06,0.118,0.0446,75.6,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",171677,17,French Montana
+Mac & Cheese 5,Where We Came From,00Y15es477cPmtEdeK3iRc,0.663,-6.671,0.608,0.129,0.0297,2.13e-06,0.129,0.13,94.25,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",112316,12,French Montana
+Mac & Cheese 5,Made It In USA,0KfO97Dmxx8XHpEOdY527f,0.598,-7.174,0.795,0.204,0.0679,0.0,0.32,0.449,83.95,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",157307,11,French Montana
+Mac & Cheese 5,Millionaire Row,07LaJ8Kt6zje3nCQ1wYwRv,0.734,-4.915,0.821,0.0721,0.0135,3.08e-05,0.399,0.34,142.967,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",166973,15,French Montana
+Mac & Cheese 5,Ride The Wave,18TM3Ot9Y3C3636nq0gUpR,0.637,-6.446,0.863,0.0699,0.0126,2.3e-06,0.443,0.311,80.0,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",110803,11,French Montana
+Mac & Cheese 5,Back In Style (Interlude),0SCgnVqsv20DnN6jwTR602,0.519,-10.075,0.455,0.133,0.212,0.00186,0.111,0.0631,94.223,1,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",168384,9,French Montana
+Mac & Cheese 5,Documentary,65xeQE5aK4O8640lzPOpYw,0.652,-6.858,0.773,0.204,0.237,1.43e-06,0.126,0.358,150.173,0,"['hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",249740,10,French Montana
+Space in My Heart,Space in My Heart,4vMI6s3uwWcxcAqVoXkATn,0.601,-6.783,0.509,0.0284,0.492,5.55e-06,0.0919,0.322,105.985,1,"['dance pop', 'latin pop', 'mexican pop']",178849,0,Enrique Iglesias
+Son of a Bitch,Son of a Bitch,5EyxR5yEN3mohQ5EycOpII,0.597,-7.514,0.679,0.174,0.271,0.0,0.0968,0.498,149.068,0,"['modern country pop', 'singer-songwriter pop']",155984,0,Jessie Murph
+Karma,Karma,5gc1YUM7XMyvzjJtNLXprG,0.529,-4.593,0.763,0.328,0.116,9.54e-05,0.115,0.409,143.3,1,"['alternative r&b', 'la pop']",187972,0,SiR
+nights and weekends,310degrees,1f1R24tV7tx0464MCz4U9C,0.507,-7.356,0.563,0.138,0.0244,8.22e-05,0.105,0.339,131.782,1,[],155225,2,310babii
+nights and weekends,no matter what,181DUxWrVJASiAqzn1tzGm,0.814,-10.159,0.414,0.0736,0.0981,0.000838,0.126,0.0745,96.475,0,[],233800,2,310babii
+nights and weekends,back it up,3I23NiySJ2e5j7T1s3Q6XL,0.877,-8.683,0.67,0.263,0.0309,0.0,0.195,0.562,100.029,0,[],167549,10,310babii
+nights and weekends,soak city (do it),5vnzq6pimcketM6jwxalfY,0.859,-6.505,0.668,0.205,0.0997,0.0,0.266,0.317,101.91,1,[],123611,0,310babii
+nights and weekends,5 seater,4sPrKPhOFAugXVoGjAoBy6,0.963,-3.505,0.616,0.169,0.131,1.9e-06,0.104,0.32,110.053,1,[],160470,8,310babii
+nights and weekends,like bow,49jpdovhmgQGrBUjQqLwLy,0.929,-9.456,0.28,0.442,0.00829,1.27e-05,0.108,0.147,99.009,1,[],116424,1,310babii
+nights and weekends,stuck,4LNwuavkEmvB489eZ9EHkf,0.959,-11.528,0.37,0.079,0.0464,0.0,0.101,0.62,107.996,0,[],177863,3,310babii
+nights and weekends,walk,3eF9FaxKv7EbtsmdSIvLIU,0.785,-9.175,0.644,0.255,0.073,7.62e-06,0.155,0.503,101.615,0,[],144823,4,310babii
+nights and weekends,paul pierce,6LzufHfS5KqLUvS6w4z9FD,0.684,-8.311,0.518,0.156,0.0977,0.0,0.378,0.424,101.029,1,[],133049,1,310babii
+nights and weekends,hit the fan,0SBNwC0AMgDodl0JGt6T7z,0.772,-6.108,0.621,0.21,0.000636,0.0,0.251,0.124,95.974,1,[],150721,0,310babii
+nights and weekends,ski resort,6VDgptVExLXkUUvrhHBzBJ,0.7,-12.335,0.436,0.22,0.121,0.000366,0.108,0.323,142.008,0,[],161541,6,310babii
+nights and weekends,rush,4IQWYzC5PIDIGxUxI67VMK,0.547,-9.081,0.703,0.307,0.0114,4.34e-05,0.108,0.194,99.851,1,[],152694,0,310babii
+nights and weekends,no option,1Y03y1O9k3AsG3lzdNiXoy,0.722,-7.662,0.432,0.189,0.341,0.0,0.148,0.154,94.989,1,[],139572,2,310babii
+nights and weekends,"soak city (feat. Mustard, OhGeesy & BlueBucksClan)",1Drdj1A2fmtweiAZdpCF6c,0.816,-7.057,0.68,0.173,0.0936,0.0,0.265,0.393,101.92,1,[],216648,23,310babii
+Thinkin’ Bout,Thinkin’ Bout,1eB4kJvJIZlFxOBWNon8Zu,0.83,-6.521,0.663,0.0291,0.332,0.00012,0.104,0.381,114.009,1,"['contemporary country', 'country', 'country road', 'modern country rock']",214187,0,Kenny Chesney
+Thinkin’ Bout,Take Her Home,36M2a9qwJIrB30b0MglgbQ,0.573,-6.13,0.802,0.1,0.184,0.0,0.125,0.533,149.068,1,"['contemporary country', 'country', 'country road', 'modern country rock']",183480,0,Kenny Chesney
+Thinkin’ Bout,Just To Say We Did,5SCLm0v5G2zuczamQYqR9w,0.567,-6.113,0.899,0.0956,0.0315,0.0,0.0969,0.594,102.155,1,"['contemporary country', 'country', 'country road', 'modern country rock']",155573,0,Kenny Chesney
+Richtivities,Richtivities,78VmtCRovWdLIz3p0Tj7nb,0.786,-5.747,0.852,0.32,0.0078,0.0,0.328,0.538,169.918,0,"['cali rap', 'trap queen']",176401,0,Saweetie
+Richtivities,Richtivities - Extended Intro,6PN4vj6Gi4MzOYcSox6eyh,0.758,-5.844,0.847,0.41,0.0113,0.0,0.267,0.385,169.926,0,"['cali rap', 'trap queen']",196570,0,Saweetie
+4EVER,Punch Me In Again,7wBQ0kQ76kb4LkxnnjtUxb,0.714,-9.334,0.626,0.171,0.00564,0.0,0.105,0.462,148.133,1,"['north carolina hip hop', 'trap']",116820,0,Stunna 4 Vegas
+4EVER,Papercut Freestyle,2WYYUeBngYrXuvgtVF9saw,0.761,-7.741,0.644,0.262,0.00297,0.0,0.148,0.507,149.009,1,"['north carolina hip hop', 'trap']",128928,0,Stunna 4 Vegas
+4EVER,Deadman,7FkSUgfvXTAhlCcUfZrWXc,0.803,-7.799,0.523,0.334,0.302,0.0,0.11,0.454,153.008,1,"['north carolina hip hop', 'trap']",153024,0,Stunna 4 Vegas
+4EVER,Ask Around,2sD23wzyaLLtXm7qy7PxzR,0.537,-5.617,0.648,0.0885,0.0089,0.0,0.123,0.119,75.764,1,"['north carolina hip hop', 'trap']",189480,0,Stunna 4 Vegas
+4EVER,Red Rum,3PPCTaXueBFQazb0m5YLQV,0.846,-7.555,0.547,0.344,0.046,0.0,0.167,0.315,137.029,0,"['north carolina hip hop', 'trap']",112176,0,Stunna 4 Vegas
+4EVER,Doin a Dance,6RCQoHQAr4cblORNIU9npL,0.768,-5.444,0.715,0.308,0.0329,0.0,0.108,0.575,125.794,1,"['north carolina hip hop', 'trap']",183000,0,Stunna 4 Vegas
+4EVER,Paranoid,7AiCoQUjYBhECyaQ6F8gGG,0.581,-4.13,0.631,0.154,0.187,0.0,0.144,0.459,68.407,1,"['north carolina hip hop', 'trap']",150909,0,Stunna 4 Vegas
+4EVER,Made Men,2WEr2e54lbCC2XMNiKPIzK,0.704,-7.977,0.617,0.287,0.0232,0.0,0.0876,0.358,85.851,1,"['north carolina hip hop', 'trap']",200986,0,Stunna 4 Vegas
+4EVER,Big Ogun,5KUFlzaZbdTcoKMPid8IH5,0.73,-4.698,0.758,0.215,0.462,0.0,0.273,0.699,144.078,1,"['north carolina hip hop', 'trap']",160653,0,Stunna 4 Vegas
+4EVER,Match My Outfit,4i6rl2EviNSpmUbtErEvOG,0.835,-6.113,0.8,0.201,0.00984,0.0,0.0844,0.64,129.982,1,"['north carolina hip hop', 'trap']",147744,0,Stunna 4 Vegas
+4EVER,Fully ARP,7fdLSFBI4SRRY0jclAV9rJ,0.604,-9.868,0.513,0.233,0.164,0.0,0.197,0.507,162.253,1,"['north carolina hip hop', 'trap']",130429,0,Stunna 4 Vegas
+4EVER,Outro,6mEHDb1lLwSEP555cKUmrw,0.714,-8.699,0.614,0.313,0.146,0.0,0.244,0.424,146.172,0,"['north carolina hip hop', 'trap']",115152,0,Stunna 4 Vegas
+SPOTIFY OUTSIDE,"Still In Shocc (Spotify OUTSIDE Version) - Live from Watts, CA",0zivr0gI6MPlcy2apSKMA7,0.713,-8.949,0.544,0.403,0.135,0.0,0.285,0.399,180.066,0,"['cali rap', 'melodic rap']",155832,34,03 Greedo
+Still,Right This Way,6VvXCIHldeydKUcbWC0vVT,0.735,-11.126,0.322,0.0519,0.307,0.329,0.103,0.046,90.017,1,"['alternative r&b', 'scandinavian r&b']",107893,16,Erika de Casier
+Still,Home Alone,3L4xlzfNLq2F3NaGasKc9i,0.732,-8.627,0.594,0.0478,0.0191,0.692,0.131,0.29,99.987,0,"['alternative r&b', 'scandinavian r&b']",210773,15,Erika de Casier
+Still,Lucky,4UZI5lPk248pK7T41dOiL9,0.564,-10.099,0.796,0.0688,0.43,0.363,0.194,0.371,162.063,1,"['alternative r&b', 'scandinavian r&b']",204827,14,Erika de Casier
+Still,The Princess,2I7MEYZs32XVWsLWC5jAmF,0.306,-16.272,0.143,0.0464,0.947,0.00206,0.112,0.413,180.216,0,"['alternative r&b', 'scandinavian r&b']",136653,14,Erika de Casier
+Still,ice,4yDy9duBm6tumzyxp9HHkm,0.777,-9.65,0.402,0.298,0.585,2.39e-05,0.366,0.779,84.005,0,"['alternative r&b', 'scandinavian r&b']",166507,12,Erika de Casier
+Still,Test It,1UMAHQ2G23kmost9bTNv26,0.811,-9.926,0.378,0.0366,0.0534,0.0528,0.0931,0.391,94.993,0,"['alternative r&b', 'scandinavian r&b']",166760,13,Erika de Casier
+Still,ooh,0uLZMy9nTqC2eITbI5AOoZ,0.606,-7.309,0.585,0.0437,0.0392,0.000606,0.0808,0.597,169.976,1,"['alternative r&b', 'scandinavian r&b']",243320,13,Erika de Casier
+Still,Believe It,0mHftcfyNVJlVDBWW4GxQ7,0.737,-10.611,0.61,0.037,0.566,0.0619,0.108,0.607,112.011,1,"['alternative r&b', 'scandinavian r&b']",187027,12,Erika de Casier
+Still,Anxious,4R6qP5zkJZxtXVtYVP9Ddv,0.543,-17.959,0.287,0.0493,0.821,0.00165,0.357,0.475,147.941,0,"['alternative r&b', 'scandinavian r&b']",128960,12,Erika de Casier
+Still,Ex-Girlfriend,3meVOmXtT2J2eYxmD9xLvx,0.727,-10.929,0.494,0.0747,0.428,0.00583,0.356,0.727,159.985,0,"['alternative r&b', 'scandinavian r&b']",215787,12,Erika de Casier
+Still,Toxic,0NqydaxZRGM4ZQoYZRZuHS,0.748,-11.199,0.512,0.0711,0.28,0.00318,0.106,0.523,90.051,0,"['alternative r&b', 'scandinavian r&b']",183213,11,Erika de Casier
+Still,My Day Off,5aQqLdmooQs8qIdMHxI2uv,0.774,-11.829,0.365,0.0535,0.467,3.01e-05,0.119,0.753,137.028,0,"['alternative r&b', 'scandinavian r&b']",214453,10,Erika de Casier
+Still,Twice,3U4eW849fjz2U8BF9ghjQb,0.438,-16.55,0.325,0.142,0.654,8.86e-06,0.215,0.153,107.351,0,"['alternative r&b', 'scandinavian r&b']",223827,11,Erika de Casier
+Still,Someone,3jfR63XcKHLVYqEq4p3bKE,0.557,-15.296,0.266,0.0399,0.793,0.00957,0.0825,0.327,121.975,0,"['alternative r&b', 'scandinavian r&b']",206253,10,Erika de Casier
+little vice,obvious,6H1K2h7HWumboTPcAW9qKz,0.705,-8.311,0.615,0.0344,0.639,0.344,0.0811,0.475,139.183,1,"['bedroom pop', 'indie pop', 'pov: indie']",192000,0,Cavetown
+little vice,alone,0610vGi3JMAOPgldBBq9XF,0.436,-9.195,0.553,0.0864,0.779,0.0539,0.221,0.251,120.391,1,"['bedroom pop', 'indie pop', 'pov: indie']",185347,0,Cavetown
+little vice,let them know they're on your mind,4vnGPRXFANbpqKfhBYuntT,0.39,-5.77,0.717,0.0435,0.207,0.108,0.13,0.207,141.683,1,"['bedroom pop', 'indie pop', 'pov: indie']",223653,0,Cavetown
+little vice,the back of the moon,48e1nizcMy9c7GE6l2PZm5,0.641,-15.187,0.214,0.0337,0.902,0.638,0.122,0.17,110.054,1,"['bedroom pop', 'indie pop', 'pov: indie']",164867,0,Cavetown
+little vice,glacier meadow,3yFBVzRAvlTbfkvoYjFC3R,0.507,-7.677,0.474,0.0281,0.724,0.0104,0.0743,0.185,110.036,1,"['bedroom pop', 'indie pop', 'pov: indie']",166341,0,Cavetown
+a bit of a mad one,"even when the sun is dead, will you tell them how hard i tried",4e7JOKEUBdrK17PWgBex8Q,0.724,-3.726,0.49,0.149,0.446,0.0,0.147,0.319,101.048,1,"['glitchcore', 'hyperpop', 'proto-hyperpop']",136772,0,glaive
+a bit of a mad one,i don't really feel it anymore,6396JMJknVD8vMZUw8Wby3,0.277,-3.784,0.578,0.14,0.529,0.0004,0.103,0.339,184.636,1,"['glitchcore', 'hyperpop', 'proto-hyperpop']",120314,0,glaive
+a bit of a mad one,huh,1JCcJJpOyMphGWHbSMpNIt,0.58,-4.814,0.766,0.0708,0.505,0.0,0.0703,0.496,168.233,1,"['glitchcore', 'hyperpop', 'proto-hyperpop']",107085,0,glaive
+a bit of a mad one,hope alaska national anthem,58e21wHFnAllDb5AvQ8bTS,0.634,-8.599,0.499,0.0777,0.799,0.0,0.229,0.756,145.727,1,"['glitchcore', 'hyperpop', 'proto-hyperpop']",119313,0,glaive
+a bit of a mad one,god is dead,5oRnhpl1cQN0zxwsV4K2m5,0.591,-6.228,0.578,0.28,0.0174,0.0,0.157,0.606,168.355,1,"['glitchcore', 'hyperpop', 'proto-hyperpop']",131272,0,glaive
+a bit of a mad one,living proof (that it hurts),23wMeomYG5labWnSVNFv2z,0.521,-4.219,0.692,0.0386,0.326,0.0,0.223,0.479,99.848,0,"['glitchcore', 'hyperpop', 'proto-hyperpop']",103392,0,glaive
+a bit of a mad one,phobie d’impulsion,1e7vLaHEDFXkxJ7GO490D5,0.554,-7.367,0.634,0.0357,0.0393,0.0,0.353,0.503,92.198,0,"['glitchcore', 'hyperpop', 'proto-hyperpop']",115950,0,glaive
+With YOU-th,I GOT YOU,0mgveJEIGjcN51w4JIQtI6,0.52,-3.706,0.805,0.0551,0.0451,0.0,0.0935,0.496,176.103,1,"['k-pop', 'k-pop girl group', 'pop']",173240,0,TWICE
+With YOU-th,ONE SPARK,7cIn67LEvk16v6komC8znS,0.592,-4.928,0.766,0.0727,0.0151,0.0,0.753,0.413,169.005,0,"['k-pop', 'k-pop girl group', 'pop']",183559,0,TWICE
+With YOU-th,RUSH,366hct4ncFRf5TOvEjMVuf,0.718,-4.307,0.759,0.0387,0.0817,4.17e-06,0.121,0.719,145.065,1,"['k-pop', 'k-pop girl group', 'pop']",156307,0,TWICE
+With YOU-th,NEW NEW,1z2vNmmIFLSw7zfhr2hxWt,0.681,-3.322,0.865,0.057,0.0142,0.0,0.104,0.595,125.01,0,"['k-pop', 'k-pop girl group', 'pop']",181560,0,TWICE
+With YOU-th,BLOOM,4bheT1Drc2vyQgN5VTwr8W,0.746,-3.392,0.773,0.0388,0.412,1.26e-05,0.155,0.707,130.007,0,"['k-pop', 'k-pop girl group', 'pop']",203333,0,TWICE
+With YOU-th,YOU GET ME,366HAwk1KLvWOwf1tml3jA,0.751,-3.284,0.921,0.0832,0.186,0.0,0.06,0.893,109.995,1,"['k-pop', 'k-pop girl group', 'pop']",153133,0,TWICE
+Skip,Skip,0OHyE7d3EfGT6jIDVRN4Qn,0.696,-6.022,0.973,0.122,0.0406,0.0193,0.142,0.428,132.0,1,"['dutch house', 'edm', 'electro house', 'pop dance', 'progressive electro house', 'progressive house']",151520,0,Sebastian Ingrosso
+Friendly Fire,Friendly Fire,1rAzOr3zpUDRtN2zsqGHiG,0.278,-5.289,0.68,0.0601,0.00675,0.0,0.258,0.252,185.418,0,"['alternative metal', 'nu metal', 'post-grunge', 'rap metal', 'rock']",176901,0,Linkin Park
+Swing Fever,Lullaby of Broadway,6D2NGWYJDpIg3BaskUW4wo,0.359,-6.057,0.753,0.131,0.552,4.47e-05,0.348,0.696,162.772,1,"['mellow gold', 'soft rock']",302800,0,Rod Stewart
+Swing Fever,Oh Marie,7uFmyiPuF3NFkumTPHbDMZ,0.432,-3.445,0.907,0.084,0.359,0.00466,0.284,0.839,109.113,1,"['mellow gold', 'soft rock']",153333,0,Rod Stewart
+Swing Fever,Sentimental Journey,1cWDTMc0XOWysUoiIhjbGs,0.59,-5.036,0.706,0.0391,0.257,3.02e-05,0.108,0.802,108.942,1,"['mellow gold', 'soft rock']",174693,0,Rod Stewart
+Swing Fever,Pennies from Heaven,6VeuzOYMfp5AgJ0UAHcQlJ,0.364,-3.606,0.838,0.207,0.538,7.48e-06,0.515,0.814,159.949,1,"['mellow gold', 'soft rock']",178773,0,Rod Stewart
+Swing Fever,Night Train,3AdFkgjCz5wioAPNPRUsO2,0.445,-4.248,0.777,0.046,0.471,0.000368,0.234,0.86,123.191,1,"['mellow gold', 'soft rock']",176587,0,Rod Stewart
+Swing Fever,Love is the Sweetest Thing,2weT7PsYvIxABxEcI7z2q0,0.5,-3.881,0.731,0.0334,0.518,2.07e-05,0.132,0.844,110.138,1,"['mellow gold', 'soft rock']",175627,0,Rod Stewart
+Swing Fever,Them There Eyes,3xE65V7CCWtG368398YXVh,0.353,-3.389,0.889,0.152,0.57,0.00836,0.249,0.823,155.156,0,"['mellow gold', 'soft rock']",144667,0,Rod Stewart
+Swing Fever,Good Rockin' Tonight,5gnUffHFVOPa1DCBcNdsva,0.503,-3.849,0.835,0.104,0.461,4.8e-06,0.697,0.962,78.065,1,"['mellow gold', 'soft rock']",170400,0,Rod Stewart
+Swing Fever,Ain't Misbehavin',5U8jT7mODNkKTlLX89vgqp,0.598,-5.579,0.765,0.102,0.648,1.47e-05,0.164,0.754,118.957,1,"['mellow gold', 'soft rock']",146187,0,Rod Stewart
+Swing Fever,Frankie and Johnny,3KqebgSFvyPBx8pC1u14L9,0.636,-5.017,0.726,0.0584,0.346,3.39e-06,0.288,0.885,119.183,1,"['mellow gold', 'soft rock']",182213,0,Rod Stewart
+Swing Fever,Walkin' My Baby Back Home,2Jt2krtOEF6ploTVVg8l0D,0.633,-5.263,0.811,0.0442,0.37,1.48e-06,0.145,0.971,142.833,1,"['mellow gold', 'soft rock']",138787,0,Rod Stewart
+Swing Fever,Almost Like Being in Love,1jcPSDVWpDu6siZNI0todp,0.376,-5.599,0.737,0.0595,0.701,0.0,0.537,0.772,142.115,1,"['mellow gold', 'soft rock']",159680,0,Rod Stewart
+Swing Fever,Tennessee Waltz,01EHOIaybplDSgSJLrEjOV,0.625,-4.701,0.876,0.039,0.0801,0.0,0.343,0.763,103.418,1,"['mellow gold', 'soft rock']",200600,0,Rod Stewart
+Lil Tune,Lil Tune,0xFKj9yBje6JakSVa2JsrO,0.784,-6.148,0.725,0.0427,0.0459,1.7e-06,0.0521,0.946,124.924,1,"['bedroom pop', 'indie poptimism', 'pov: indie']",238936,0,Gus Dapperton
+Starving (feat. Teezo Touchdown),Starving (feat. Teezo Touchdown),6zELuTXrMMOk4fFIf3OErT,0.802,-6.375,0.496,0.048,0.435,0.000959,0.0994,0.804,119.972,0,"['alternative r&b', 'modern indie pop']",216842,0,AUDREY NUNA
+Note To Self,Lead Us Again,5NQzezvEsKtmKvCSSU0Vd5,0.368,-6.85,0.6,0.0605,0.356,0.0,0.2,0.351,167.962,0,[],272976,0,DOE
+Note To Self,Holy Hands,2Z0pauR9e9WoevrWn3oou6,0.513,-6.723,0.588,0.0515,0.243,0.0,0.0988,0.584,125.241,0,[],204437,0,DOE
+Note To Self,God Is In Control,7AxQvlBBM1r4zUZYt6lE3d,0.468,-7.061,0.528,0.0357,0.12,0.0,0.071,0.148,149.983,1,[],234297,0,DOE
+Note To Self,So Glad We Met,6XxsqgrgQtDzcJTI8QlHYk,0.514,-8.047,0.291,0.0305,0.905,0.0,0.0818,0.204,76.203,1,[],282809,0,DOE
+Note To Self,Show Me,6PUUm0u7Vpq4I3ChCVrmkh,0.435,-12.698,0.417,0.0425,0.91,0.000139,0.125,0.352,180.024,1,[],214589,0,DOE
+Note To Self,Breathe,4QvchxEDRzAosUOkZzJGI6,0.558,-9.38,0.394,0.0434,0.625,0.0,0.0982,0.0949,56.454,1,[],172218,0,DOE
+Good News Sold,Good News Sold,2nK23mwuUUiJTx9efT9Lvb,0.384,-9.759,0.567,0.0367,0.834,0.000208,0.131,0.432,80.069,1,"['contemporary country', 'country road']",203432,0,Jordan Davis
+Daniel,Somebody New,5LNpE5qKey6xgQFGcfs6Gf,0.564,-8.708,0.727,0.0282,0.00468,0.134,0.129,0.41,118.99,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",222813,0,Real Estate
+Daniel,Haunted World,3iDe3JBNKYKVo0lImjGJP1,0.706,-8.907,0.631,0.0254,0.212,0.000216,0.125,0.712,127.996,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",182440,0,Real Estate
+Daniel,Water Underground,2rBQHG1rlfZNzJhbr7RmDT,0.703,-7.245,0.664,0.0314,0.0232,0.0542,0.133,0.919,111.907,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",206547,0,Real Estate
+Daniel,Flowers,4fqNoM2d2URotMit7GlmlI,0.669,-8.877,0.799,0.0272,0.103,0.643,0.108,0.879,119.937,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",168173,0,Real Estate
+Daniel,Interior,6kr9sXbvCknjbnXasy32wf,0.534,-10.194,0.649,0.0324,0.388,0.000214,0.127,0.269,88.037,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",237787,0,Real Estate
+Daniel,Freeze Brain,6lPGAs7HX8rnv7MCrIutQA,0.557,-9.315,0.809,0.0391,0.014,0.804,0.116,0.945,169.975,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",208280,0,Real Estate
+Daniel,Say No More,56zQCXlMS2ndntCQkyhZKq,0.515,-9.116,0.894,0.0517,0.176,0.09,0.125,0.761,153.895,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",209613,0,Real Estate
+Daniel,Airdrop,3Uhk3BFfE0L2zUR8aXLvtc,0.556,-9.797,0.817,0.0328,0.0747,0.0475,0.134,0.804,151.939,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",190987,0,Real Estate
+Daniel,Victoria,6XrUSp8QRXApbBm3H4zqUK,0.595,-8.589,0.753,0.0282,0.142,0.369,0.0744,0.56,116.006,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",176933,0,Real Estate
+Daniel,Market Street,1zk1aRDUVKUtDRoBQ1ceLq,0.627,-8.274,0.796,0.0274,0.0533,0.00468,0.178,0.863,124.082,1,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",169427,0,Real Estate
+Daniel,You Are Here,5mN9SrvJJ4y5IU2it0Xd8M,0.53,-9.32,0.637,0.0279,0.466,0.0894,0.0992,0.115,93.007,0,"['chamber pop', 'chillwave', 'dreamo', 'experimental pop', 'indie rock', 'indietronica', 'lo-fi', 'neo-psychedelic', 'new jersey indie', 'noise pop', 'shimmer pop']",308720,0,Real Estate
+EASY,Good Bones,4UXmlYr1AbcsWsIbrUz2DC,0.508,-5.868,0.888,0.162,0.143,0.0,0.161,0.594,141.076,0,['k-pop girl group'],160002,69,LE SSERAFIM
+EASY,EASY,2O4Bb2WCkjlTPO827OnBMI,0.744,-5.154,0.7,0.0507,0.189,2.74e-06,0.114,0.602,165.004,1,['k-pop girl group'],164545,78,LE SSERAFIM
+EASY,Swan Song,2GquhrcHbl2zOnF5javAFp,0.709,-4.629,0.628,0.0263,0.325,0.0,0.246,0.59,90.038,0,['k-pop girl group'],157179,72,LE SSERAFIM
+EASY,Smart,4lR8sYGMGZPvthF2yUfo7T,0.799,-5.474,0.675,0.0465,0.115,0.0,0.0833,0.594,113.076,1,['k-pop girl group'],166384,73,LE SSERAFIM
+EASY,We got so much,5fCKBIJ7BwaCpxxwZCbS5X,0.686,-3.506,0.658,0.0863,0.0944,0.0,0.207,0.353,101.0,1,['k-pop girl group'],165748,70,LE SSERAFIM
+The Heart Racers,tell me,3dD7X9zJVr7PvJEvVSP9S0,0.754,-6.025,0.731,0.0479,0.0659,4.11e-05,0.0807,0.884,128.692,1,"['bedroom r&b', 'sped up']",162292,0,Kanii
+The Heart Racers,diva,5U39FvgtKCE95Qf3rQMYtn,0.788,-8.179,0.728,0.158,0.214,0.000152,0.424,0.535,120.073,0,"['bedroom r&b', 'sped up']",148078,0,Kanii
+The Heart Racers,Heart Racing,3hQQMXcG3rqPFmO8yQNHL3,0.818,-6.755,0.803,0.0996,0.034,2.59e-05,0.222,0.692,119.988,0,"['bedroom r&b', 'sped up']",156107,0,Kanii
+The Heart Racers,lost without you,1CMk6fIJskTuR0UYi0Xx4t,0.703,-4.791,0.789,0.0486,0.0461,0.0,0.102,0.0881,95.797,0,"['bedroom r&b', 'sped up']",220519,0,Kanii
+Dune: Part Two (Original Motion Picture Soundtrack),Beginnings Are Such Delicate Times,299rXvRKRr5E32DvIbk1sn,0.152,-28.844,0.0164,0.0388,0.835,0.14,0.1,0.0336,135.803,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",536280,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Eclipse,7997Fg3oHuE4FLeikWGk1k,0.0962,-24.969,0.0596,0.0396,0.168,0.878,0.0782,0.0343,89.441,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",313952,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),The Sietch,3NaheYA1t6Lv29kEIfddQD,0.191,-27.217,0.0886,0.0346,0.0588,0.749,0.11,0.0338,78.643,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",154325,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Water of Life,2bpnYEKTWf5jyvRqUKZ9qJ,0.0753,-18.114,0.184,0.0409,0.0318,0.809,0.0646,0.0388,176.275,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",186960,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),A Time of Quiet Between the Storms,7lG5m4JN0exualOkghSNXq,0.0651,-20.893,0.0654,0.039,0.614,0.453,0.0856,0.0358,70.903,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",261797,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Harvester Attack,11B6dTrdv0oHCJNkvNLYRp,0.529,-14.919,0.476,0.05,0.000395,0.624,0.118,0.0969,119.964,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",220302,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Worm Ride,6cs7PMoobGoGVz8xZlAnXb,0.129,-13.136,0.4,0.0339,0.0127,0.927,0.112,0.0546,78.656,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",139807,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Ornithopter Attack,7q9DWirqkFFZDzNagf7esc,0.332,-13.831,0.704,0.04,0.000359,0.645,0.115,0.0389,108.471,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",130700,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Each Man Is a Little War,4ClLx8EUuahEmWLf3EfRAa,0.0949,-27.492,0.16,0.0381,0.76,0.962,0.117,0.0542,73.566,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",81313,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Harkonnen Arena,1XGqJG2n2lUq5MrlVNOay3,0.186,-18.305,0.259,0.0455,0.0824,0.967,0.0683,0.0444,100.264,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",322150,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Spice,5xxSfFbHgKxwDoisd1nb3n,0.243,-17.812,0.551,0.0556,0.593,0.92,0.244,0.157,91.515,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",37222,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Seduction,67NYOoqh6W5pHyqxUr55RF,0.189,-26.953,0.00708,0.0379,0.768,0.654,0.0811,0.0823,191.875,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",122080,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Never Lose Me,31Fo1rMpiux0IJ0xnL29za,0.2,-38.591,0.00764,0.0444,0.335,0.15,0.0758,0.0371,77.281,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",76362,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Travel South,3sCkXSB72WtV7GMSLCC7ui,0.206,-14.393,0.432,0.0436,0.000171,0.442,0.0911,0.0361,114.309,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",70424,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Paul Drinks,6Xv5KpaCPYxgLRijInviVC,0.0795,-19.483,0.283,0.0455,0.245,0.922,0.0879,0.0394,170.459,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",107797,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Resurrection,6cryu85hnENcwiSe5ZlWrl,0.139,-27.63,0.0484,0.0344,0.103,0.855,0.101,0.0377,81.445,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",136507,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Arrival,2w2kbuV4jYHtT922M0q2Pj,0.384,-18.356,0.218,0.0361,0.00848,0.759,0.113,0.338,107.502,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",100915,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Southern Messiah,633k0QGasCqCIjdiSG2bez,0.104,-22.616,0.0153,0.0362,0.204,0.856,0.104,0.0367,91.694,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",322437,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),The Emperor,0ONRp6XVFBqHLxcXIzckWG,0.162,-17.623,0.236,0.0381,0.173,0.859,0.139,0.0334,82.884,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",98502,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Worm Army,7yKtn0IODXXis1CSctLG4z,0.124,-16.125,0.391,0.0562,0.00234,0.489,0.104,0.0399,153.324,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",213470,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Gurney Battle,1EowAXVjoBVmHJs7zaBjwb,0.17,-15.245,0.404,0.0539,0.000292,0.967,0.116,0.0414,115.549,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",145681,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),You Fought Well,5e2yZ8H1DXa67ojEqUnQAz,0.116,-20.618,0.135,0.0307,0.276,0.903,0.104,0.0641,85.1,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",102167,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Kiss the Ring,61Ps2sXXwiYCcyAynt81JI,0.0605,-16.588,0.246,0.0488,0.0991,0.548,0.246,0.032,65.685,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",192179,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Only I Will Remain,6yLQmfQLDGtUYHG34W0FcH,0.164,-22.716,0.0371,0.0346,0.578,0.855,0.115,0.0322,79.975,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",404360,0,Hans Zimmer
+Dune: Part Two (Original Motion Picture Soundtrack),Lisan al Gaib,2YF90rAMJp3QCCZN6zBXOA,0.149,-19.272,0.193,0.032,0.542,0.863,0.348,0.0351,94.874,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",396946,0,Hans Zimmer
+Showtime,Showtime,0YLhxYUv69go9H8iirbSWO,0.466,-5.974,0.823,0.0567,0.00298,9.66e-05,0.156,0.214,81.641,1,"['modern alternative rock', 'modern rock', 'stomp pop', 'welsh rock']",280016,0,Catfish and the Bottlemen
+Your Friends (feat. Summer Walker),Your Friends (feat. Summer Walker),0u4jOsRESGP1irJNTJQlGX,0.598,-7.781,0.55,0.482,0.229,0.0,0.127,0.523,77.596,1,['rva drill'],214038,0,Hunxho
+GLOOM DIVISION,DOWNSIDE,49sFu3Kz7zf94qT27b2ZF9,0.33,-3.042,0.932,0.121,0.00111,0.00714,0.146,0.718,76.025,1,"['alt z', 'pov: indie']",212822,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,GLOOMTOWN BRATS,2eNInLSd5pENWqSrCasPHv,0.766,-3.184,0.804,0.0541,0.0306,1.58e-05,0.0356,0.939,116.014,1,"['alt z', 'pov: indie']",193543,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,INFATUATION,4V6hm3QahP4boB8faCXRRv,0.542,-7.119,0.767,0.0743,0.00841,1.05e-05,0.0564,0.891,163.924,0,"['alt z', 'pov: indie']",207943,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,WHAT LOVE?,1xjlU8yuvnP5SyGifDuGQi,0.656,-3.793,0.846,0.0401,0.0532,0.00019,0.143,0.926,102.001,1,"['alt z', 'pov: indie']",195433,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,SPKOTHDVL,1qV5rOhaYIBBZd4pUb0VfO,0.624,-3.956,0.679,0.116,0.0441,0.0075,0.136,0.86,143.017,0,"['alt z', 'pov: indie']",181382,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,SIXFT,1voNv7mqbcQnreBth7A6ng,0.596,-5.968,0.9,0.0392,0.029,0.0,0.356,0.93,152.977,1,"['alt z', 'pov: indie']",204642,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,FIND ME,6zzQfeBEDzHQZsG2SCXFR9,0.559,-5.326,0.699,0.0973,0.0628,0.00016,0.184,0.737,158.032,0,"['alt z', 'pov: indie']",201316,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,KISS & TELL,4WwVyNZ2WO2Sw2vuBZUukJ,0.583,-3.692,0.864,0.0299,0.0343,0.0,0.107,0.909,102.701,0,"['alt z', 'pov: indie']",208418,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,A LETTER,6lrTdLFrkzqhiVpp7WFwjr,0.475,-5.649,0.755,0.053,0.00324,0.0702,0.132,0.426,136.039,1,"['alt z', 'pov: indie']",193194,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,SATANIC PANIC,7Jk2rx4E65mYuVcO81ER4O,0.575,-2.306,0.854,0.172,0.0072,0.0,0.144,0.643,125.027,1,"['alt z', 'pov: indie']",186284,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,SUNNYSIDE [Feat. Will Joseph Cook],4WrOMAAReiVHRHJSZtlJ97,0.548,-3.872,0.949,0.0651,0.0386,0.0,0.547,0.76,159.977,1,"['alt z', 'pov: indie']",196398,0,I DONT KNOW HOW BUT THEY FOUND ME
+GLOOM DIVISION,iDIOTS OF Oz,7E0aM6IDx2dix9dQBK8cOH,0.645,-3.786,0.916,0.0641,0.0582,0.000307,0.203,0.615,100.008,1,"['alt z', 'pov: indie']",180313,0,I DONT KNOW HOW BUT THEY FOUND ME
+Training Season,Training Season,6Qb7YsAqH4wWFUMbGsCpap,0.815,-4.5,0.582,0.0532,0.0365,1.45e-06,0.138,0.671,123.03,0,"['dance pop', 'pop', 'uk pop']",209488,89,Dua Lipa
+Training Season,Training Season - Extended,2FZwnQYXFyg6b5sCRHQ0fD,0.882,-5.142,0.522,0.0672,0.0199,0.000102,0.114,0.651,123.062,0,"['dance pop', 'pop', 'uk pop']",295870,74,Dua Lipa
+Training Season,Training Season - Instrumental,3ydu59KTnEPp1VRA53C0l5,0.908,-6.681,0.503,0.0681,0.0102,0.953,0.091,0.589,123.015,1,"['dance pop', 'pop', 'uk pop']",209488,67,Dua Lipa
+Training Season,Training Season - Acapella,0kNGo8dorKBCri06bClWZP,0.72,-17.732,0.122,0.0611,0.691,0.0,0.358,0.69,122.876,0,"['dance pop', 'pop', 'uk pop']",214146,64,Dua Lipa
+Bittersweet,Bittersweet,7yfRb4seXT7w8zVMW0dXNa,0.44,-5.73,0.636,0.0705,0.564,0.0,0.253,0.687,158.475,0,"['atl hip hop', 'melodic rap', 'rap', 'trap']",191493,73,Gunna
+CONTIGO (with Tiësto),CONTIGO (with Tiësto),4UkUxO2WlKLc0Q1iEutGGh,0.846,-7.826,0.545,0.0736,0.178,6.23e-06,0.0989,0.268,122.029,1,"['reggaeton', 'reggaeton colombiano', 'trap latino', 'urbano latino']",192787,86,KAROL G
+TEXAS HOLD 'EM,TEXAS HOLD 'EM,7AYmToZ5y67fBjq4RLFbuq,0.725,-6.514,0.709,0.072,0.588,0.0,0.135,0.353,110.024,1,"['pop', 'r&b']",235636,77,Beyoncé
+TEXAS HOLD 'EM,TEXAS HOLD 'EM - Instrumental,1EehYf4PaTPLUEinJb42ip,0.743,-12.633,0.528,0.0508,0.386,0.869,0.126,0.411,109.976,1,"['pop', 'r&b']",235636,53,Beyoncé
+TEXAS HOLD 'EM,TEXAS HOLD 'EM - Acapella,3CO6HOUlId7rETe7JNFqwD,0.736,-7.636,0.372,0.263,0.804,0.0,0.135,0.451,109.843,1,"['pop', 'r&b']",228254,52,Beyoncé
+LLAMADA PERDIDA,La Corriente,5IvVa8Omy6aJ5R8hXawbIH,0.792,-6.678,0.754,0.0366,0.524,0.0,0.388,0.961,128.043,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",183802,53,Prince Royce
+LLAMADA PERDIDA,No Te Vayas,4kSKSQzD2LlAnufH41Itsn,0.788,-4.129,0.753,0.0437,0.659,0.00294,0.0957,0.925,129.053,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",213349,52,Prince Royce
+LLAMADA PERDIDA,Sufro (feat. Ala Jaza),6oE6a5jFnZlNwdV66uONhQ,0.815,-3.209,0.773,0.035,0.676,0.000784,0.072,0.948,122.02,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",180944,50,Prince Royce
+LLAMADA PERDIDA,Te Espero - feat. Maria Becerra,0yZSHWzoIYQZLXPwcwNce2,0.732,-5.084,0.689,0.0308,0.35,0.0,0.0429,0.817,126.95,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",246850,51,Prince Royce
+LLAMADA PERDIDA,Llamada Perdida,5DVkyleuvjqxrOrCecO9af,0.798,-6.084,0.621,0.0418,0.561,4.38e-05,0.412,0.728,130.001,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",187634,51,Prince Royce
+LLAMADA PERDIDA,Champaña,7vBy8bKzY2ygY6TcX9ZUQK,0.762,-3.899,0.779,0.0437,0.781,7.49e-06,0.103,0.801,135.996,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",181317,50,Prince Royce
+LLAMADA PERDIDA,Boogie Chata (feat. A Boogie Wit da Hoodie),0KmbZSG6sTyZoflJbg9Uwu,0.772,-4.575,0.746,0.032,0.55,1.5e-06,0.0869,0.949,127.003,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",221422,51,Prince Royce
+LLAMADA PERDIDA,Borrador,0rfYoj39A6dJm8o2uwwBRS,0.739,-4.793,0.711,0.0428,0.608,0.00241,0.326,0.91,122.982,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",236093,50,Prince Royce
+LLAMADA PERDIDA,Los Lambones,1EWRSU1Kts9mTthv5dSAtK,0.66,-6.819,0.814,0.878,0.917,0.0,0.798,0.741,51.538,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",42125,46,Prince Royce
+LLAMADA PERDIDA,Anestesiada (feat. Luis Miguel Del Amargue),0E4h8zC9FLEAFia0XzRL1e,0.808,-2.965,0.81,0.0338,0.527,2.41e-06,0.0954,0.963,139.996,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",229537,49,Prince Royce
+LLAMADA PERDIDA,Cosas de la Peda (feat. Gabito Ballesteros),7nRgLd2Zq4w42iVTfXjIC2,0.829,-2.963,0.825,0.0423,0.385,0.0,0.159,0.926,127.939,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",161898,51,Prince Royce
+LLAMADA PERDIDA,Si Ya No Volverás,7kUSep3CvyAemLAZiYBKkL,0.729,-5.275,0.729,0.0321,0.401,0.0,0.27,0.884,121.914,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",283366,49,Prince Royce
+LLAMADA PERDIDA,Morfina (feat. Paloma Mami),5FJBIe3cG4y9uUaIxuP4vH,0.788,-5.044,0.773,0.0354,0.403,0.0,0.519,0.937,129.963,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",229475,51,Prince Royce
+LLAMADA PERDIDA,¿Cómo Salimos de Este Lío? (feat. Lenny Tavárez),2PfxJD7dCabWhsHDseFVml,0.694,-4.489,0.621,0.0496,0.292,0.0,0.0951,0.439,156.028,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",197344,48,Prince Royce
+LLAMADA PERDIDA,La Vida Te Hace Fuerte,7qbDbcOs7sA78Ym34HUNiO,0.781,-3.742,0.72,0.0374,0.594,1.74e-06,0.603,0.961,127.074,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",198490,47,Prince Royce
+LLAMADA PERDIDA,Si Te Preguntan... - feat. Nicky Jam & Jay Wheeler,2r1L6F0JvRf4eUboSZGYwb,0.76,-2.854,0.802,0.0306,0.531,0.0,0.0555,0.919,136.944,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",223074,48,Prince Royce
+LLAMADA PERDIDA,Matar el Sentimiento,29fBLELFOWJvrCw91g8LCu,0.589,-4.957,0.874,0.134,0.162,0.000207,0.164,0.84,73.329,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",216839,45,Prince Royce
+LLAMADA PERDIDA,Frío en el Infierno,3sHf9Js6f6JxlNKCtwZ8zO,0.607,-5.015,0.386,0.0285,0.793,0.0,0.222,0.564,122.843,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",179416,45,Prince Royce
+LLAMADA PERDIDA,Un Papel,2gu1umAwaVF9vGjCFH9TMp,0.778,-5.056,0.735,0.034,0.557,0.0,0.091,0.885,124.972,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",216268,46,Prince Royce
+LLAMADA PERDIDA,Me EnRD,7aXr2JNUHePmPOg7EI4uF5,0.8,-4.468,0.694,0.0344,0.696,0.0,0.074,0.968,124.97,1,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",185822,48,Prince Royce
+LLAMADA PERDIDA,Otra Vez,4L1DDj27AUFLP6T87R0HvX,0.744,-5.24,0.767,0.0291,0.215,1.36e-05,0.127,0.88,126.974,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",221360,45,Prince Royce
+LLAMADA PERDIDA,LE DOY 20 MIL,6At9C06bOI2gjJkyQtMBcH,0.789,-9.48,0.832,0.0526,0.12,0.000354,0.162,0.973,86.682,1,"['dembow', 'rap dominicano', 'trap latino', 'urbano latino']",182793,43,El Alfa
+LLAMADA PERDIDA,Lao' a Lao',5LYUCnzTIkOBVOAIj5j7Qv,0.76,-3.784,0.77,0.0393,0.128,9.01e-06,0.18,0.697,130.012,0,"['bachata', 'latin hip hop', 'latin pop', 'urbano latino']",184341,44,Prince Royce
+2093,Psycho CEO,2dyAiC9k6s0mWnMSQRQJGd,0.558,-8.791,0.508,0.0312,0.00868,0.000709,0.202,0.039,137.091,1,"['pluggnb', 'rage rap']",225985,77,Yeat
+2093,Power Trip,3bDH7eIQ84QWdBeWwffUZD,0.546,-14.783,0.358,0.119,0.609,0.000333,0.146,0.26,140.186,0,"['pluggnb', 'rage rap']",264569,74,Yeat
+2093,Breathe,5NAOhPAZ57eFAXr3qatS6i,0.771,-13.0,0.541,0.0612,0.0275,0.881,0.105,0.106,118.064,1,"['pluggnb', 'rage rap']",170847,80,Yeat
+2093,Morë,7KdQOqCspznOjPDT0KAnuq,0.462,-10.027,0.743,0.198,0.0104,0.125,0.284,0.192,164.209,1,"['pluggnb', 'rage rap']",165401,73,Yeat
+2093,Bought The Earth,5Bno6wFa22tRbFUwh4iZdk,0.266,-11.871,0.374,0.066,0.0664,0.118,0.332,0.0815,79.117,0,"['pluggnb', 'rage rap']",178286,72,Yeat
+2093,Nothing Changë,3rLjenWhYQNFGI1xrvTHWy,0.661,-8.996,0.509,0.146,0.0071,0.000575,0.12,0.131,163.899,1,"['pluggnb', 'rage rap']",237073,73,Yeat
+2093,U Should Know,17vVm6v7GE2tP2KRVbCwqv,0.682,-10.899,0.751,0.0933,0.0876,0.0171,0.194,0.464,139.046,1,"['pluggnb', 'rage rap']",186475,71,Yeat
+2093,Lyfestylë (with Lil Wayne),15qRV1yUqFR6ViOwxoopod,0.706,-8.561,0.498,0.126,0.145,0.0,0.0733,0.252,76.977,1,"['pluggnb', 'rage rap']",236883,75,Yeat
+2093,ILUV,30ln1OwxEZdXDfEploBcsU,0.759,-9.803,0.585,0.215,0.0625,0.00187,0.487,0.344,128.011,1,"['pluggnb', 'rage rap']",183750,74,Yeat
+2093,Tell më,1ObrUCFugAMJoXcvpggbOd,0.474,-10.978,0.516,0.0522,0.239,0.0015,0.608,0.189,131.103,1,"['pluggnb', 'rage rap']",243664,71,Yeat
+2093,Shade,3vpocwyn0RvKzeXo1tzSrW,0.376,-6.601,0.731,0.0636,0.107,0.0,0.0978,0.253,99.224,0,"['pluggnb', 'rage rap']",242121,69,Yeat
+2093,Keep Pushin,49wkg1xBo56T3oSa778RWA,0.606,-9.708,0.564,0.0542,0.284,0.0509,0.214,0.0395,114.994,0,"['pluggnb', 'rage rap']",166957,68,Yeat
+2093,Riot & Set it off,2qzkFJtbIFrGpOctOBeCbi,0.477,-12.799,0.555,0.0395,0.119,0.923,0.123,0.0368,132.12,1,"['pluggnb', 'rage rap']",158182,69,Yeat
+2093,Team ceo,0D01toUYF9V47nYuzov5BZ,0.58,-7.62,0.732,0.049,0.16,0.00563,0.49,0.542,95.0,0,"['pluggnb', 'rage rap']",197053,68,Yeat
+2093,2093,3si9GTRnTpVGI1UIysHtrC,0.639,-13.069,0.331,0.0343,0.508,0.102,0.113,0.0796,119.918,1,"['pluggnb', 'rage rap']",144000,69,Yeat
+2093,Stand On It (with Future),7H3lr9bsPBGFx5NyTuBBGc,0.584,-9.614,0.593,0.138,0.00407,0.000849,0.226,0.319,149.972,0,"['pluggnb', 'rage rap']",180800,76,Yeat
+2093,Familia,2OM0MeY7mPIRbs8SCzRdTH,0.696,-8.502,0.534,0.0641,0.014,0.0237,0.51,0.103,75.977,1,"['pluggnb', 'rage rap']",154737,71,Yeat
+2093,Mr. Inbetweenit,0S4xIJdaXd30Y7Lqe5WQws,0.51,-10.947,0.691,0.104,0.275,0.806,0.134,0.148,139.964,1,"['pluggnb', 'rage rap']",198857,69,Yeat
+2093,Psychocainë,3xGMKrKN8DdLltEfA17ivN,0.586,-13.143,0.571,0.136,0.109,0.744,0.206,0.0884,77.992,1,"['pluggnb', 'rage rap']",166154,68,Yeat
+2093,Run Thëy Mouth,6Y9LODoptY2RDhLJtZXAG7,0.694,-10.52,0.493,0.304,0.0236,0.0483,0.116,0.312,158.032,1,"['pluggnb', 'rage rap']",206565,70,Yeat
+2093,If We Being Rëal,0YThXX1dqUpYBLyJNAsF9N,0.458,-6.688,0.496,0.0398,0.271,2.5e-05,0.158,0.0354,128.108,1,"['pluggnb', 'rage rap']",172500,68,Yeat
+2093,1093,4ueAQTrrK9U3gx1VubzdcD,0.402,-7.683,0.54,0.0395,0.13,0.0,0.21,0.0932,80.087,1,"['pluggnb', 'rage rap']",156000,68,Yeat
+Capricorn / Gen-X Cops,Capricorn,2tKqhcDNVVKXJqllKzrecM,0.563,-3.889,0.644,0.0318,0.159,0.000311,0.118,0.525,140.022,1,"['baroque pop', 'chamber pop', 'garage rock', 'indie rock', 'indietronica', 'modern rock']",249560,68,Vampire Weekend
+Capricorn / Gen-X Cops,Gen-X Cops,0UqpCnZlv5X2IJf9OOR5fh,0.522,-5.213,0.837,0.0463,0.01,0.00411,0.157,0.345,167.954,1,"['baroque pop', 'chamber pop', 'garage rock', 'indie rock', 'indietronica', 'modern rock']",227747,61,Vampire Weekend
+Older,Older,2EBtLxQSV8EHpk4gHoMnl3,0.33,-10.683,0.184,0.0401,0.903,0.0,0.11,0.188,82.895,1,"['alt z', 'boston folk', 'indie pop', 'singer-songwriter pop']",201304,72,Lizzy McAlpine
+This Is Me...Now (Deluxe),This Is Me…Now,7tblXZqxmga29fz6m9Pzir,0.772,-6.559,0.44,0.0511,0.42,0.0,0.173,0.228,128.064,0,"['dance pop', 'pop', 'urban contemporary']",253379,52,Jennifer Lopez
+This Is Me...Now (Deluxe),To Be Yours,5dPsICkmApdmIonZ1hyAsq,0.654,-6.008,0.617,0.0558,0.0985,0.0,0.182,0.463,82.993,1,"['dance pop', 'pop', 'urban contemporary']",198825,50,Jennifer Lopez
+This Is Me...Now (Deluxe),Mad in Love,01xcCdkSX3s50MPtWaYkpC,0.625,-5.23,0.568,0.0993,0.0647,0.0,0.144,0.521,167.124,0,"['dance pop', 'pop', 'urban contemporary']",186341,49,Jennifer Lopez
+This Is Me...Now (Deluxe),Can't Get Enough,6SSZfUwJuFmPvLssmMhTMj,0.767,-2.615,0.749,0.0421,0.00169,0.0,0.0491,0.643,100.021,1,"['dance pop', 'pop', 'urban contemporary']",186600,49,Jennifer Lopez
+This Is Me...Now (Deluxe),not.going.anywhere.,1kNe74Q5XaOeaAc8Y0TSpS,0.871,-2.996,0.468,0.0954,0.27,0.0,0.103,0.538,100.018,0,"['dance pop', 'pop', 'urban contemporary']",210167,49,Jennifer Lopez
+This Is Me...Now (Deluxe),Rebound,6rI8HMXaW7yytpHK3R72pZ,0.78,-5.292,0.646,0.072,0.118,0.0,0.0927,0.736,138.007,0,"['dance pop', 'pop', 'urban contemporary']",182597,49,Jennifer Lopez
+This Is Me...Now (Deluxe),"Dear Ben, Pt. II",5wHXBN7aP2lm8H0BwyG9CP,0.622,-6.132,0.789,0.142,0.374,0.0,0.113,0.175,159.924,0,"['dance pop', 'pop', 'urban contemporary']",219266,49,Jennifer Lopez
+This Is Me...Now (Deluxe),Hummingbird,7xl8Bg3rcjYsF31NUGbrQA,0.641,-4.74,0.749,0.187,0.0598,0.0,0.041,0.681,182.066,1,"['dance pop', 'pop', 'urban contemporary']",165155,47,Jennifer Lopez
+This Is Me...Now (Deluxe),Hearts and Flowers,0OWoqy35NqD7uCHP0GfnYz,0.587,-5.701,0.824,0.147,0.0242,0.000139,0.199,0.536,179.9,0,"['dance pop', 'pop', 'urban contemporary']",250171,48,Jennifer Lopez
+This Is Me...Now (Deluxe),Broken Like Me,5rG1QyJG6qzbZggkGVSZqs,0.511,-6.131,0.341,0.0355,0.56,0.0,0.108,0.0741,77.233,0,"['dance pop', 'pop', 'urban contemporary']",196045,47,Jennifer Lopez
+This Is Me...Now (Deluxe),This Time Around,1M3nsmajH3GqxyEnKvLaCa,0.739,-4.815,0.709,0.0859,0.0183,0.0,0.36,0.479,100.065,1,"['dance pop', 'pop', 'urban contemporary']",235523,46,Jennifer Lopez
+This Is Me...Now (Deluxe),Midnight Trip to Vegas,2rPSufk94EfOXXuHf8knn1,0.734,-5.495,0.621,0.0748,0.0342,0.0,0.0836,0.235,100.069,1,"['dance pop', 'pop', 'urban contemporary']",191449,46,Jennifer Lopez
+This Is Me...Now (Deluxe),Greatest Love Story Never Told,4j2MgPjw7HVLhSYEux3wj5,0.633,-4.945,0.509,0.0348,0.331,0.0,0.191,0.506,103.917,0,"['dance pop', 'pop', 'urban contemporary']",187027,46,Jennifer Lopez
+This Is Me...Now (Deluxe),Rebound (feat. Anuel AA),0kc2XuAnTuAA4viTMoKsjV,0.777,-5.296,0.652,0.0999,0.213,0.0,0.0925,0.663,138.034,0,"['dance pop', 'pop', 'urban contemporary']",199134,66,Jennifer Lopez
+This Is Me...Now (Deluxe),Can't Get Enough (feat. Latto),0IIBnREn8yTPYb0YE8GSgo,0.793,-3.142,0.763,0.0519,0.00677,0.0,0.0459,0.676,100.019,1,"['dance pop', 'pop', 'urban contemporary']",207285,47,Jennifer Lopez
+This Is Me...Now (Deluxe),Can't Get Enough (Bruno Martini Remix),7qAI2WdpMPlwB5VUbFW9lz,0.708,-8.211,0.883,0.0401,0.0101,1.33e-05,0.347,0.579,122.013,0,"['dance pop', 'pop', 'urban contemporary']",169180,43,Jennifer Lopez
+Shiver,Shiver,1ls2PNiOHOxmSfHRyslgAl,0.537,-4.616,0.924,0.034,0.0013,3.42e-05,0.108,0.0623,127.025,0,"['edm', 'house', 'pop dance', 'tech house', 'uk dance']",234331,74,John Summit
+Whatever She Wants,Whatever She Wants,57wp7VFnV8X0pSVnYArGeJ,0.82,-7.358,0.487,0.0959,0.102,0.0,0.0803,0.431,96.028,0,"['kentucky hip hop', 'r&b', 'rap']",161342,79,Bryson Tiller
+Yeern 101,Yeern 101,3K5yjMCFHN4TRWKj1zdKIQ,0.867,-6.646,0.761,0.142,0.182,0.0,0.0848,0.362,138.004,1,"['gangster rap', 'hip hop', 'pop rap', 'rap', 'southern hip hop', 'trap']",146087,71,ScHoolboy Q
+TANGK,IDEA 01,1rv0JLczQyv4fWAxj7gXW7,0.358,-12.253,0.419,0.0369,0.642,0.959,0.106,0.133,147.244,1,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",218493,62,IDLES
+TANGK,Gift Horse,67CrKLE8d3Qhm4gcltiKs1,0.666,-5.573,0.838,0.0649,0.00196,0.228,0.0982,0.374,142.999,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",249587,63,IDLES
+TANGK,POP POP POP,7f4azWcTVEDHZ7DSc5eh5a,0.724,-7.938,0.728,0.0796,0.228,0.101,0.282,0.175,122.984,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",256573,65,IDLES
+TANGK,Roy,1HJIlcwr027WWiOyatjMJr,0.699,-6.573,0.655,0.0275,0.00276,0.366,0.101,0.412,103.507,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",249853,62,IDLES
+TANGK,A Gospel,0bWRo1Ez6cr2faTodTVNv4,0.597,-12.827,0.31,0.029,0.986,0.631,0.114,0.181,95.492,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",225240,60,IDLES
+TANGK,Dancer,5MP8QCjsJQPJ5ApdHMg3dl,0.601,-6.391,0.851,0.0424,0.00798,2.84e-05,0.318,0.6,141.155,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",189493,61,IDLES
+TANGK,Grace,0UWLqOtqAd0JRUYgoJBb9w,0.372,-8.956,0.84,0.0374,0.241,0.714,0.11,0.629,112.998,1,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",233320,60,IDLES
+TANGK,Hall & Oates,771CBX3SgJLH2yAmi6E8DV,0.484,-4.657,0.867,0.106,0.000789,4.41e-06,0.0718,0.342,76.418,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",143413,59,IDLES
+TANGK,Jungle,5WdInKMw4cJbL7DmA0UpE9,0.589,-7.316,0.879,0.0384,0.0667,0.489,0.0865,0.142,91.706,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",251347,59,IDLES
+TANGK,Gratitude,14JQx98YnChYtErCvxOt8X,0.533,-6.635,0.794,0.0325,0.0327,0.000231,0.3,0.328,85.939,1,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",221240,58,IDLES
+TANGK,Monolith,0G3biWydEg6qbzvrc9IitS,0.278,-19.413,0.0807,0.0355,0.862,0.784,0.0998,0.0381,185.417,0,"['bristol indie', 'crank wave', 'indie rock', 'modern rock']",172707,58,IDLES
+Live from Spotify Studios,The Show - Live from Spotify Studios,56bIUBWx6yrq1JTWFM82c6,0.457,-10.424,0.137,0.0366,0.938,0.0,0.704,0.261,132.42,1,['pop'],200142,52,Niall Horan
+Live from Spotify Studios,Heaven - Live from Spotify Studios,1U2BfVi8H4gPs6rNHrclyz,0.495,-8.543,0.418,0.0284,0.692,0.0,0.688,0.606,172.217,1,['pop'],189333,53,Niall Horan
+Live from Spotify Studios,This Town - Live from Spotify Studios,7eVG5zncgwSJB5khvf2B8U,0.511,-9.021,0.349,0.032,0.891,0.0,0.69,0.274,111.466,1,['pop'],235393,52,Niall Horan
+Live from Spotify Studios,On A Night Like Tonight - Live from Spotify Studios,1xfKq8tisAbFtZ5O8RMOGz,0.517,-9.283,0.333,0.0274,0.635,0.000163,0.2,0.298,79.794,1,['pop'],199326,51,Niall Horan
+Live from Spotify Studios,Black And White - Live from Spotify Studios,0nj7279qa5psHwVFQlCWny,0.577,-9.66,0.34,0.0523,0.715,1.3e-06,0.713,0.403,137.531,1,['pop'],274612,51,Niall Horan
+Live from Spotify Studios,You Could Start A Cult - Live from Spotify Studios,2fWqTX6zcIHCfhJjLA5pxR,0.506,-11.288,0.113,0.0311,0.829,4.3e-06,0.733,0.2,83.985,1,['pop'],176056,61,Niall Horan
+Live from Spotify Studios,Something In The Orange - Live from Spotify Studios,2heUqkPUW94qw4k316LunM,0.413,-10.168,0.247,0.0326,0.777,2.6e-06,0.753,0.221,113.047,1,['pop'],241162,52,Niall Horan
+Live from Spotify Studios,Flicker - Live from Spotify Studios,0MwHJwGze9oXo69sNqHFME,0.516,-13.388,0.174,0.0346,0.882,4.24e-06,0.695,0.267,113.525,1,['pop'],276095,51,Niall Horan
+Live from Spotify Studios,Science - Live from Spotify Studios,4epiR8t9lvf6l67UfuDO4d,0.37,-11.866,0.0645,0.0425,0.956,0.0,0.715,0.388,195.887,1,['pop'],175174,49,Niall Horan
+Live from Spotify Studios,Meltdown - Live from Spotify Studios,1wHV3bXMItedCpcljjoCBU,0.446,-11.179,0.251,0.0355,0.829,0.0,0.374,0.285,73.616,1,['pop'],230162,49,Niall Horan
+Live from Spotify Studios,Slow Hands - Live from Spotify Studios,5KLcGWnrASw1TTbzn1vHy0,0.661,-9.32,0.464,0.0525,0.558,4.43e-06,0.717,0.527,87.477,1,['pop'],206947,50,Niall Horan
+Sorrys & Ferraris,Sorrys & Ferraris,0tCqfQ0MHZBYvsZ169ZnUM,0.689,-8.874,0.484,0.383,0.0554,0.0,0.0666,0.35,161.077,1,"['chicago rap', 'rap']",167915,74,Polo G
+Grief Chapter,Nobody Escapes,2ukKKMDPaio2DV0p1Dfqq9,0.354,-7.66,0.773,0.0351,0.0525,0.0,0.11,0.615,139.959,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",175117,54,Mother Mother
+Grief Chapter,To My Heart,2w1kKDVDR5X1XpqTj7kHua,0.34,-8.122,0.782,0.0388,0.501,0.000769,0.109,0.18,94.53,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",185754,53,Mother Mother
+Grief Chapter,Explode!,1ROCJzbhjpP7uYRrse4fzf,0.735,-5.632,0.731,0.0342,0.0216,4.95e-05,0.0694,0.732,124.044,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",151028,61,Mother Mother
+Grief Chapter,Head Shrink,53GbvZ5ZVsiHYFanorx37W,0.47,-6.416,0.599,0.0379,0.259,0.0,0.0837,0.53,121.588,0,"['canadian indie rock', 'pov: indie', 'vancouver indie']",195042,53,Mother Mother
+Grief Chapter,Days,121hagAJZPqdIO2Fu351fE,0.677,-5.387,0.728,0.0477,0.0474,0.0,0.127,0.587,102.593,0,"['canadian indie rock', 'pov: indie', 'vancouver indie']",176412,53,Mother Mother
+Grief Chapter,Forever,0lHDBjsX0zhWio97UcPHb9,0.504,-8.775,0.473,0.0273,0.332,0.0873,0.149,0.42,108.185,0,"['canadian indie rock', 'pov: indie', 'vancouver indie']",350015,53,Mother Mother
+Grief Chapter,Normalize,52YImqxH52w5BoZKJWsDBX,0.373,-5.4,0.872,0.0549,0.00892,0.00226,0.153,0.547,89.034,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",259869,51,Mother Mother
+Grief Chapter,Goddamn Staying Power,6L6w3jdrK56L1KVabhEGKS,0.254,-8.415,0.403,0.0356,0.778,0.0,0.0957,0.0969,168.52,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",77352,50,Mother Mother
+Grief Chapter,The Matrix,0GDfRJ1ewazvrnY5l8VXp7,0.489,-5.872,0.836,0.0537,0.00115,0.00473,0.669,0.54,154.034,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",201722,53,Mother Mother
+Grief Chapter,God's Plan,6ZIcUAsRyPk7KDzOzzJ5Gd,0.672,-7.009,0.705,0.0251,0.0129,0.00011,0.364,0.514,101.99,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",257578,51,Mother Mother
+Grief Chapter,End of Me,0dBdI1vHDoVTJKUBmZ1Lt3,0.538,-5.009,0.885,0.0657,0.00331,0.000101,0.717,0.604,144.017,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",205866,51,Mother Mother
+Grief Chapter,Grief Chapter,7nq3Df8o7CiNasfzbsI9Fc,0.483,-8.764,0.43,0.035,0.765,0.000406,0.113,0.183,143.359,1,"['canadian indie rock', 'pov: indie', 'vancouver indie']",191675,50,Mother Mother
+Nu King,Nu King,7kqHVQAWw8eU8CjAXQB9UD,0.593,-8.04,0.507,0.218,0.138,0.0,0.329,0.382,103.689,0,"['dance pop', 'pop']",94280,68,Jason Derulo
+Nu King,Spicy Margarita,22bZVqJfATps2ETj7017Ms,0.713,-4.758,0.836,0.126,0.0133,0.0,0.237,0.683,129.989,0,"['dance pop', 'pop']",154376,72,Jason Derulo
+Nu King,Mad Love,1fdZOKnkFIcdDxeuSL0Flf,0.82,-6.935,0.73,0.145,0.237,1.29e-05,0.106,0.685,116.01,0,"['dance pop', 'pop']",210813,65,Jason Derulo
+Nu King,U + I,7I3SL3UA8YUP7eVSZQNFz9,0.43,-7.636,0.361,0.0317,0.64,0.0,0.119,0.36,68.406,1,"['dance pop', 'pop']",179999,63,Jason Derulo
+Nu King,Lie To Me,0MiYAcm2DTLVtDgIOhvk83,0.653,-4.971,0.7,0.0445,0.0286,1.44e-06,0.239,0.265,101.037,1,"['dance pop', 'pop']",201854,63,Jason Derulo
+Nu King,Favorite Song,4hVSroa3xdAv13tURL7Juw,0.817,-5.919,0.703,0.0461,0.0802,0.0,0.336,0.652,120.004,1,"['dance pop', 'pop']",156604,64,Jason Derulo
+Nu King,POV,4BA39GXb5YKzqwaHwD0LbN,0.286,-6.956,0.54,0.0681,0.00149,0.0,0.539,0.184,182.288,0,"['dance pop', 'pop']",224041,63,Jason Derulo
+Nu King,Last Night,2Ta6ifieWLIajtXPI8NSra,0.888,-5.589,0.683,0.108,0.0868,0.0,0.0538,0.336,125.95,0,"['dance pop', 'pop']",142451,66,Jason Derulo
+Nu King,Take You Dancing,3at4D3FZnJnYR0Mfcn6JSN,0.78,-5.22,0.687,0.0468,0.0411,0.0,0.0701,0.741,112.975,1,"['dance pop', 'pop']",190306,70,Jason Derulo
+Nu King,Don't Go Nowhere,7BShpGbqBIxHvNu1awXZoa,0.666,-5.591,0.521,0.0743,0.0597,0.0,0.114,0.577,100.036,1,"['dance pop', 'pop']",166505,62,Jason Derulo
+Nu King,Proximity,1kWXo4P7vGyvuqxdK4qpfZ,0.487,-6.468,0.572,0.0497,0.128,0.0,0.25,0.359,133.885,1,"['dance pop', 'pop']",201462,63,Jason Derulo
+Nu King,Limbo,2UW5ifwOQtU7rHUwv3BFZ3,0.74,-5.506,0.835,0.186,0.192,0.0,0.302,0.819,102.993,1,"['dance pop', 'pop']",142937,63,Jason Derulo
+Nu King,Jalebi Baby,4nhwseR9LDtlvUZTArrEmO,0.569,-5.276,0.894,0.0637,0.0182,0.0,0.231,0.818,186.083,1,[],169634,63,Tesher
+Nu King,Comatose,7tRf2ze8P11vSrWQiHJHrS,0.658,-6.381,0.628,0.21,0.0772,1.97e-05,0.183,0.42,179.936,0,"['dance pop', 'pop']",164643,64,Jason Derulo
+Nu King,Slow Low,5hmxbGHnxB9veBsMNDq6xw,0.492,-5.805,0.771,0.0706,0.0478,1.65e-05,0.445,0.522,184.503,0,"['dance pop', 'pop']",184365,64,Jason Derulo
+Nu King,Swalla (feat. Nicki Minaj & Ty Dolla $ign),58w5J5yNWeGZ7a4cM1rO7Y,0.689,-4.901,0.789,0.122,0.154,0.0,0.203,0.745,98.043,1,"['dance pop', 'pop']",216409,67,Jason Derulo
+Nu King,Tip Toe (feat. French Montana),0TY3jVGwGDwDabLyQLVRQQ,0.847,-5.151,0.702,0.0596,0.0246,0.0,0.0678,0.647,98.008,0,"['dance pop', 'pop']",187521,63,Jason Derulo
+Nu King,Lifestyle (feat. Adam Levine),5fdbH2X0eyH3T6lBh2ZtVU,0.741,-6.411,0.631,0.0361,0.023,0.0,0.125,0.709,123.052,0,"['dance pop', 'pop']",153865,64,Jason Derulo
+Nu King,When Love Sucks (feat. Dido),4600GBKsBQ3fP6lgAHFJGm,0.631,-7.142,0.707,0.0845,0.0187,0.0,0.106,0.574,97.967,0,"['dance pop', 'pop']",169646,65,Jason Derulo
+Nu King,Save The Last Dance,08OpxRYstXYw1jGyBkHUa1,0.532,-6.71,0.481,0.0362,0.521,0.0,0.135,0.409,149.966,1,"['dance pop', 'pop']",213315,64,Jason Derulo
+Nu King,Ayo Girl - Haitian Konpa Remix,48JKrZ93DDJiKZdP6U1E27,0.632,-6.46,0.783,0.0476,0.0712,0.0,0.142,0.797,95.07,1,"['dance pop', 'pop']",187371,63,Jason Derulo
+Nu King,Down,78dsAqvPezU0xkeEJMjlj3,0.732,-5.014,0.738,0.292,0.0725,0.0,0.203,0.734,115.923,0,"['dance pop', 'pop']",129797,74,Jason Derulo
+Nu King,So Many Hearts,3nnbsRAJ5qdwYn5kEte331,0.553,-5.071,0.673,0.258,0.132,0.0,0.0687,0.693,84.416,0,"['dance pop', 'pop']",153882,64,Jason Derulo
+Nu King,Hands On Me (feat. Meghan Trainor),5dp6w04qEvpgthExVg8kyG,0.682,-7.533,0.653,0.12,0.0169,0.0,0.101,0.664,141.844,1,"['dance pop', 'pop']",183022,66,Jason Derulo
+Nu King,Underwater,73nr1caW0kVkA6hWI4d261,0.554,-7.687,0.361,0.0254,0.753,0.0,0.326,0.539,89.928,1,"['dance pop', 'pop']",253914,63,Jason Derulo
+Nu King,Love Not War (The Tampa Beat),3ykxCaAw7skX74oLe3UDZp,0.723,-3.673,0.863,0.0662,0.0861,0.0,0.122,0.882,98.027,1,"['dance pop', 'pop']",191138,50,Jason Derulo
+Nu King,Acapulco,6H0gZ1R4W9tIbb6HVvjNEe,0.77,-4.218,0.799,0.0512,0.0351,0.0,0.141,0.465,122.091,1,"['dance pop', 'pop']",139672,71,Jason Derulo
+Country's Cool Again,Country's Cool Again,6fL5O5y6pSeU5Hjx9SgKar,0.549,-3.714,0.901,0.0705,0.101,5.7e-06,0.139,0.803,170.008,0,"['contemporary country', 'modern country pop']",218280,64,Lainey Wilson
+PRATTS & PAIN,Adored,1J8Gz6rDoKF8xYbcwSgjpe,0.585,-7.492,0.831,0.0329,0.000444,0.186,0.122,0.416,91.917,1,[],160787,53,Royel Otis
+PRATTS & PAIN,Fried Rice,2HmgKS7xb0VpmvC30AV3ij,0.497,-6.017,0.868,0.0553,9.52e-05,0.00773,0.387,0.315,147.038,1,[],207120,51,Royel Otis
+PRATTS & PAIN,Foam,4lfuRRTLD4UFkSVVArVVaK,0.65,-6.146,0.777,0.0541,0.00106,0.0162,0.125,0.935,175.07,0,[],185213,58,Royel Otis
+PRATTS & PAIN,Sonic Blue,4hP9SM3Q1ryrYrID6HL2Jm,0.438,-5.699,0.842,0.0434,0.000806,0.00905,0.128,0.391,183.002,1,[],197720,50,Royel Otis
+PRATTS & PAIN,Heading For The Door,12KqF1lYRkDVb0cjNaL3Wh,0.605,-7.59,0.71,0.028,0.000347,0.0994,0.0941,0.549,79.502,1,[],227200,51,Royel Otis
+PRATTS & PAIN,Velvet,51TUscmmjV7nv9QxAYW8oT,0.533,-7.385,0.67,0.0318,0.00301,0.0805,0.0803,0.322,123.866,1,[],131547,49,Royel Otis
+PRATTS & PAIN,IHYSM,1bAOd9uRZovRRYAJs9Tfmp,0.557,-6.063,0.951,0.043,0.00234,0.0875,0.0974,0.931,177.975,1,[],190533,49,Royel Otis
+PRATTS & PAIN,Molly,2aMeTnW8eWlcI7Ub5zAGU1,0.628,-9.857,0.561,0.0259,0.0662,0.316,0.158,0.169,133.066,0,[],240720,47,Royel Otis
+PRATTS & PAIN,Daisy Chain,2UdvERw9wKr010n5mStSZt,0.592,-6.278,0.93,0.0342,0.00107,0.0567,0.0929,0.819,143.961,0,[],181280,48,Royel Otis
+PRATTS & PAIN,Sofa King,7zuC164dO3vwgBMap1dFiu,0.565,-5.055,0.898,0.0412,0.00491,0.00296,0.254,0.864,97.021,1,[],196317,49,Royel Otis
+PRATTS & PAIN,Glory to Glory,5c7H3XooDjJHNPOewiaanS,0.569,-6.266,0.881,0.0434,0.00112,1.88e-06,0.167,0.79,142.148,1,[],186840,47,Royel Otis
+PRATTS & PAIN,Always Always,1paif9dGr7cc5t1SF1Wkgf,0.654,-8.981,0.709,0.0278,0.374,0.392,0.0816,0.625,120.001,1,[],180133,46,Royel Otis
+PRATTS & PAIN,Big Ciggie,0zRqzj7hAi6lZUy7OzNzRJ,0.549,-6.875,0.651,0.0317,0.0922,0.159,0.0972,0.799,202.247,0,[],160680,45,Royel Otis
+GRIP,Damn Gloves,6BHSftkYtJT9EVuYHBO51b,0.866,-9.647,0.409,0.177,0.194,0.019,0.102,0.513,129.969,0,"['alternative r&b', 'escape room', 'experimental r&b']",151926,43,serpentwithfeet
+GRIP,Safe Word,57rOWCL9Ho65p8FsYF3IXx,0.711,-9.832,0.558,0.0486,0.287,0.156,0.141,0.566,101.012,0,"['alternative r&b', 'escape room', 'experimental r&b']",166125,42,serpentwithfeet
+GRIP,Spades,6iyQmvqCeujbS5ItjP343p,0.843,-10.373,0.477,0.102,0.0343,0.00152,0.0899,0.697,138.026,1,"['alternative r&b', 'escape room', 'experimental r&b']",205309,41,serpentwithfeet
+GRIP,Deep End,7CzQ08nw0Ix474qnNOR3Cl,0.694,-12.102,0.468,0.05,0.687,0.000521,0.115,0.364,106.029,0,"['alternative r&b', 'escape room', 'experimental r&b']",166125,40,serpentwithfeet
+GRIP,Rum / Throwback,2ZI6DOJi6De9yvRMKRa1RH,0.41,-12.549,0.447,0.361,0.305,9.05e-05,0.169,0.355,82.377,1,"['alternative r&b', 'escape room', 'experimental r&b']",221980,39,serpentwithfeet
+GRIP,Black Air Force,3p40Dn8L2BUvaufeRBBLgm,0.588,-9.27,0.588,0.301,0.295,7.74e-05,0.107,0.256,126.964,0,"['alternative r&b', 'escape room', 'experimental r&b']",168021,44,serpentwithfeet
+GRIP,Hummin',0oY3HzlYXiARSDsR4z44Lm,0.651,-16.314,0.284,0.05,0.683,0.175,0.126,0.494,90.004,0,"['alternative r&b', 'escape room', 'experimental r&b']",174375,38,serpentwithfeet
+GRIP,Ellipsis,3MaBdTM6hLwb4n280HJaia,0.727,-9.27,0.596,0.0314,0.524,0.6,0.146,0.397,136.017,0,"['alternative r&b', 'escape room', 'experimental r&b']",201219,46,serpentwithfeet
+GRIP,Lucky Me,2qhpdMFTiAMM4ZEsFPqyzv,0.538,-6.384,0.431,0.0319,0.806,0.0,0.0843,0.506,155.852,0,"['alternative r&b', 'escape room', 'experimental r&b']",147719,40,serpentwithfeet
+GRIP,1 to 10,0q7CUHfGK2TVOgeyo1b7r1,0.641,-10.514,0.557,0.0717,0.313,0.0152,0.1,0.478,91.013,0,"['alternative r&b', 'escape room', 'experimental r&b']",151062,37,serpentwithfeet
+Heartbreak & Alcohol,Heartbreak & Alcohol,5GXhlMF4fbI0aJaxtR4ilc,0.745,-3.185,0.778,0.0339,0.195,0.0,0.0967,0.874,139.944,1,['black americana'],166033,57,BRELAND
+House On Fire,House On Fire,5RZr7XkmM2iMtNjxApbS8n,0.497,-5.3,0.471,0.0255,0.375,0.0,0.3,0.602,180.008,0,['melodic rap'],185166,63,iann dior
+"Desire, I Want To Turn Into You: Everasking Edition",Welcome To My Island,1z76T6bhoBdIszzE0aDpNK,0.692,-6.104,0.627,0.0564,0.0836,9.38e-05,0.198,0.36,118.0,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",232625,21,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Pretty In Possible,4bpigD2vimmkWlakZgj3pJ,0.71,-9.338,0.626,0.0383,0.109,0.00096,0.119,0.276,100.0,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",216375,20,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Bunny Is A Rider,1xOcmrKVXiBwG7Ad6Y7Z6y,0.796,-7.311,0.663,0.0494,0.0732,0.00135,0.185,0.426,110.009,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",193957,19,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Sunset,2PLYhGXKrJ9fZv55ixWF6R,0.642,-5.352,0.753,0.0577,0.609,4e-05,0.231,0.698,122.027,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",162909,19,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Crude Drawing Of An Angel,1aejijV9g0PJDC4HBJqqEe,0.589,-11.468,0.372,0.0362,0.733,0.0103,0.0893,0.222,89.084,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",209068,18,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",I Believe,2iEHRkvoxFUK3s4NokI2GP,0.673,-8.281,0.625,0.0294,0.0964,0.00376,0.141,0.406,129.965,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",247375,18,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Fly To You (feat. Grimes and Dido),0d5hdWiFemuyxAH4L0auLR,0.469,-12.131,0.416,0.0418,0.105,0.000581,0.0686,0.124,161.045,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",245125,18,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Blood And Butter,5d2gjfU0r3r38KSEpLdc1J,0.589,-6.699,0.682,0.0347,0.229,0.00174,0.0583,0.398,90.027,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",267500,17,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Hopedrunk Everasking,1c1eD5HULWx3wS0TqFqfwo,0.148,-13.425,0.216,0.0366,0.898,4.06e-06,0.338,0.0925,179.539,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",199000,16,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Butterfly Net,3rAIRAa1RYA6gTGhhHxjqc,0.568,-9.23,0.319,0.0328,0.394,0.000163,0.0758,0.188,125.952,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",276000,15,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Smoke,0kJFGQkWYbDNTa5cpPdWMC,0.665,-8.888,0.645,0.0481,0.166,0.00812,0.131,0.443,118.979,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",177500,16,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Billions,5Wug4J8QIPwZrnp6VvfoX0,0.579,-7.892,0.679,0.109,0.169,6.69e-05,0.101,0.361,139.94,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",297515,16,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Dang,0ZWUnLoyji01PyE6qWKp2y,0.817,-7.011,0.375,0.0592,0.012,0.118,0.41,0.531,134.998,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",164514,18,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Spring Is Coming With A Strawberry In The Mouth,0I49aN2b9qfw1UWtctmNtr,0.706,-5.874,0.803,0.0339,0.0849,0.0354,0.0678,0.482,118.988,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",233416,24,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Butterfly Net (feat. Weyes Blood),0mbLSX5Rs08lBvegcH6RcW,0.575,-9.352,0.25,0.0276,0.718,3.98e-05,0.0776,0.167,138.005,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",333167,20,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Meanwhile,3s2uboSSbpEGd32kS5GkpK,0.468,-17.545,0.199,0.136,0.92,0.0282,0.366,0.249,119.161,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",88333,19,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Coma,1fr2ip2dkCpckGFdRZQKBn,0.442,-5.057,0.972,0.338,0.506,0.00254,0.0919,0.128,152.505,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",344998,21,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Gambler's Prayer,1wMCibTowa2OlIXULfdPS8,0.639,-11.18,0.373,0.053,0.305,0.0237,0.372,0.342,174.015,1,"['art pop', 'escape room', 'indie pop', 'indietronica']",227500,20,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",Long Road Home,3RRGqoQw0xUWz2OhyNu8Lk,0.391,-10.517,0.405,0.0424,0.739,0.000893,0.15,0.342,77.32,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",224000,30,Caroline Polachek
+"Desire, I Want To Turn Into You: Everasking Edition",I Believe - Acoustic Version,5DK1TnutakQxicS2mVINJS,0.541,-8.923,0.456,0.0281,0.462,0.000791,0.371,0.177,131.513,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",275750,23,Caroline Polachek
+Pa' las Vibras 2,Heisenbern,5o85qzTzakjNsy4XjxsP4W,0.788,-5.231,0.675,0.235,0.169,0.0,0.228,0.657,145.03,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",187448,58,Herencia de Patrones
+Pa' las Vibras 2,Siempre Activo,0K4SyhuWJ915Og82kI8DRz,0.78,-7.741,0.674,0.188,0.297,0.0,0.275,0.872,155.093,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",266347,59,Herencia de Patrones
+Pa' las Vibras 2,Buena Vida Mala Fama,29n0HRYteSorRJK9a4rKrp,0.666,-6.68,0.72,0.0802,0.142,0.0,0.371,0.825,154.66,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",152433,58,Herencia de Patrones
+Pa' las Vibras 2,Compa P,0PF1gMMaMks94xvo2s4d8U,0.83,-7.759,0.81,0.0688,0.228,0.0,0.377,0.806,111.433,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",203534,57,Herencia de Patrones
+Pa' las Vibras 2,Bolista,25gHie42igZIOaRlBXQQtH,0.768,-7.492,0.599,0.054,0.257,0.0,0.114,0.566,118.719,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",248184,56,Herencia de Patrones
+Pa' las Vibras 2,Con la Bola,2sRRhpr13wR4SrxAtlVjdh,0.734,-6.719,0.548,0.0371,0.24,0.0,0.0947,0.49,107.619,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",207898,62,Herencia de Patrones
+Pa' las Vibras 2,Casino,2fcLXXBJ43R0vFDU06rL5N,0.485,-6.381,0.642,0.0845,0.185,0.0,0.128,0.652,82.012,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",181034,56,Herencia de Patrones
+Pa' las Vibras 2,G Wrapz,6Y1bNhRwceoRK6hxwvsKhX,0.603,-8.081,0.573,0.0596,0.196,0.0,0.324,0.52,109.466,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",194727,55,Herencia de Patrones
+Dark Matter,Dark Matter,0HLRccMV34ON7T0hH1qEVn,0.495,-3.798,0.961,0.145,0.000251,0.0,0.0729,0.403,100.036,1,"['alternative metal', 'alternative rock', 'classic rock', 'grunge', 'permanent wave', 'rock']",211720,72,Pearl Jam
+Dusk,Let It Fade,0sNBOB1SzidGkIf6tss8Iz,0.307,-11.083,0.344,0.0403,0.857,0.245,0.142,0.145,86.404,0,"['guatemalan pop', 'latinx alternative', 'rock chapin']",290640,29,Gaby Moreno
+Dusk,New Dawn,5BGwqU8mOCyyRP8PKmYMdV,0.507,-10.411,0.476,0.0296,0.617,0.0854,0.095,0.196,77.965,0,"['guatemalan pop', 'latinx alternative', 'rock chapin']",205227,35,Gaby Moreno
+Dusk,Solid Ground,37o285F2ES1VYdFbJ5bjRR,0.58,-4.744,0.692,0.0428,0.119,0.0364,0.0915,0.682,112.701,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",233880,29,Gaby Moreno
+Dusk,El Saber - Dusk Version,04LLSr9iiurCF5ug4BmGfa,0.279,-8.716,0.33,0.0296,0.74,0.0121,0.124,0.326,176.624,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",253027,26,Gaby Moreno
+Dusk,A Song In My Heart,6vEvZpO64OYGzxCdSgQSTD,0.333,-7.788,0.544,0.0372,0.549,0.00143,0.106,0.213,152.813,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",269987,25,Gaby Moreno
+Dusk,Ain't That The Way It Goes?,3qZbqEzv3QjZB4fRvz7c5N,0.728,-6.612,0.651,0.027,0.714,3.73e-05,0.102,0.845,108.101,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",198027,25,Gaby Moreno
+Dusk,I'll Be Your Baby Tonight,3TQtMYYU9YbPoraMen7UXs,0.67,-7.666,0.467,0.0379,0.356,0.000479,0.355,0.593,109.012,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",253320,25,Gaby Moreno
+Dusk,Rainy Season,5ZYnapfGptVYVt271eN8Hz,0.437,-14.107,0.183,0.0372,0.955,0.00118,0.233,0.328,74.094,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",132160,24,Gaby Moreno
+Dusk,Luna de Xelajú (feat. Oscar Isaac) - Dusk Version,6SLRN9ZLNZNP7GbjRNYxgM,0.336,-11.092,0.281,0.0314,0.899,0.000521,0.125,0.171,143.104,1,"['guatemalan pop', 'latinx alternative', 'rock chapin']",196551,26,Gaby Moreno
+Dusk,Dance The Night Away,09bMSq4TLfb9zu2EFOvWIw,0.499,-13.777,0.227,0.0292,0.891,0.0102,0.0967,0.224,86.062,0,"['guatemalan pop', 'latinx alternative', 'rock chapin']",225667,24,Gaby Moreno
+Lovers In A Past Life (with Rag'n'Bone Man),Lovers In A Past Life (with Rag'n'Bone Man),6v4ABPB255HDSWyIj3S9Wn,0.752,-3.871,0.793,0.0423,0.0713,1.71e-05,0.135,0.725,129.992,0,"['dance pop', 'edm', 'electro house', 'house', 'pop', 'pop dance', 'progressive house', 'uk dance']",160650,75,Calvin Harris
+LOVE IN STEREO,STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM),3W2kGv8CcwRl2MWQN5vxKL,0.656,-5.295,0.695,0.103,0.0824,0.0,0.38,0.589,152.859,0,"['singer-songwriter pop', 'teen pop', 'viral pop']",173336,64,MAX
+LOVE IN STEREO,IT'S YOU (feat. keshi),1hWDc5jD5br9pXSOtubFlf,0.663,-11.579,0.328,0.0601,0.85,0.00019,0.141,0.446,89.892,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",173427,56,MAX
+LOVE IN STEREO,SAY LESS,25kNQbnvRVwX8uYTsYWE1e,0.814,-6.052,0.814,0.0581,0.0488,0.0032,0.0255,0.841,119.984,0,"['singer-songwriter pop', 'teen pop', 'viral pop']",151229,47,MAX
+LOVE IN STEREO,WOAH,36XCADzLJExnYnK5QIHMgQ,0.702,-8.18,0.713,0.288,0.249,5.4e-05,0.0876,0.695,160.024,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",156373,47,MAX
+LOVE IN STEREO,GUCCI BAG,6i2aECSESETukg3mdWUTBP,0.866,-11.082,0.48,0.099,0.382,0.204,0.0887,0.612,93.005,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",134213,44,MAX
+LOVE IN STEREO,KEEP IT CHILL,3dBo68wH6fquYZ9IauH3yM,0.776,-3.558,0.662,0.126,0.0336,0.0,0.14,0.495,97.947,0,"['singer-songwriter pop', 'teen pop', 'viral pop']",148947,44,MAX
+LOVE IN STEREO,LOVE NEVER FELT LIKE THIS,2h3slSQMBstt11fys4CFYb,0.771,-6.82,0.587,0.0651,0.709,2.05e-05,0.106,0.782,93.971,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",175040,55,MAX
+LOVE IN STEREO,STRINGS (feat. JVKE & Bazzi),0YNbCCep4pGK70IXnXJJAV,0.667,-7.184,0.627,0.122,0.248,0.0,0.174,0.498,143.948,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",153461,48,MAX
+LOVE IN STEREO,SUMMER '16,61Fj9ut04z0Y632071T48L,0.619,-7.201,0.659,0.0967,0.377,1.54e-05,0.0837,0.55,90.021,0,"['singer-songwriter pop', 'teen pop', 'viral pop']",191973,45,MAX
+LOVE IN STEREO,WASABI,2xM0qj1bxFldH3BgLIzcve,0.737,-5.032,0.845,0.226,0.0457,0.0,0.077,0.546,113.0,0,"['singer-songwriter pop', 'teen pop', 'viral pop']",167840,43,MAX
+LOVE IN STEREO,BUTTERFLIES,33wQ73bQJcHmyeDgwrG9Cl,0.705,-5.794,0.556,0.04,0.428,0.0,0.083,0.449,88.04,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",191267,49,MAX
+LOVE IN STEREO,EDIE CELINE,7wgFnslXyMWoL2StIxKYfO,0.433,-8.837,0.248,0.0424,0.869,0.0,0.227,0.639,93.49,1,"['singer-songwriter pop', 'teen pop', 'viral pop']",183947,41,MAX
+Missing Out,Missing Out,2kAYu8GaEILjHWtqYg83TD,0.677,-9.187,0.585,0.0433,0.589,0.0898,0.0855,0.889,79.994,1,['indie pop'],217320,57,Maya Hawke
+Your Apartment,Your Apartment,2F8GiqfSE1JSjLGHlHMmQa,0.558,-3.225,0.873,0.0601,0.00109,0.00202,0.116,0.711,142.019,1,['pov: indie'],198707,68,Wallows
+Hole In My Head,Hole In My Head,39FkjMarlvPHCghpQ5S8yE,0.353,-3.993,0.968,0.0942,0.00209,0.000523,0.355,0.659,188.942,1,"['acoustic punk', 'folk punk']",101674,39,Laura Jane Grace
+Hole In My Head,I’m Not A Cop,2d6In6RbIMBX3U7AznB1PW,0.363,-5.302,0.857,0.0479,0.301,0.0,0.184,0.557,81.06,1,"['acoustic punk', 'folk punk']",142977,39,Laura Jane Grace
+Hole In My Head,Dysphoria Hoodie,3RdGsaceb1MkLjTZWrYTYS,0.633,-7.162,0.485,0.0287,0.488,0.0,0.239,0.598,76.63,1,"['acoustic punk', 'folk punk']",154396,37,Laura Jane Grace
+Hole In My Head,Birds Talk Too,3aA7Q4RzfNcWq8Vq1xvMYW,0.571,-4.264,0.758,0.0398,0.118,1.5e-06,0.103,0.966,164.88,1,"['acoustic punk', 'folk punk']",117604,37,Laura Jane Grace
+Hole In My Head,Punk Rock In Basements,2dqa5kS4y7S8v4qmmK5mOl,0.755,-5.431,0.843,0.0358,0.655,0.0,0.172,0.986,128.011,1,"['acoustic punk', 'folk punk']",129801,37,Laura Jane Grace
+Hole In My Head,Cuffing Season,035Jb831EPOKAZcvByUgxp,0.74,-6.286,0.624,0.0334,0.359,0.0,0.1,0.84,103.635,1,"['acoustic punk', 'folk punk']",146855,37,Laura Jane Grace
+Hole In My Head,Tacos & Toast,3Lp0WEzqBkF0VFTmS3FFNl,0.667,-7.231,0.314,0.0289,0.809,0.0,0.117,0.367,137.532,1,"['acoustic punk', 'folk punk']",145761,36,Laura Jane Grace
+Hole In My Head,Mercenary,4z0QZe0H0GpUmPg5vcrtYs,0.75,-5.586,0.634,0.0257,0.228,0.0,0.0878,0.721,92.979,1,"['acoustic punk', 'folk punk']",147674,36,Laura Jane Grace
+Hole In My Head,Keep Your Wheels Straight,3zWCrYZg2gjx5ln1gW3J4P,0.64,-6.372,0.492,0.0328,0.247,0.0,0.0993,0.497,115.805,1,"['acoustic punk', 'folk punk']",158866,36,Laura Jane Grace
+Hole In My Head,Hard Feelings,7ichczKGRtjoJ4p202yXpp,0.647,-6.331,0.532,0.0277,0.853,0.0,0.134,0.566,103.96,1,"['acoustic punk', 'folk punk']",132883,35,Laura Jane Grace
+Hole In My Head,Give Up The Ghost,4HVfx2P8ggwwIlLupiZVMB,0.719,-5.684,0.457,0.0399,0.552,0.0,0.129,0.211,141.386,1,"['acoustic punk', 'folk punk']",157107,35,Laura Jane Grace
+Brown Paper Bag,Brown Paper Bag,1305CPBxxAlpxmTciVehNu,0.416,-4.962,0.59,0.0313,0.00154,0.843,0.0866,0.158,123.932,1,"['brooklyn indie', 'dream pop', 'dreamo', 'indie rock', 'indie surf', 'modern dream pop', 'neo-psychedelic', 'nu gaze', 'shoegaze']",265000,55,DIIV
+"A Time of Quiet Between the Storms / Harvester Attack (from ""Dune: Part Two"")",A Time of Quiet Between the Storms,18bwTFfiQi3cGbU61l1OIj,0.0651,-20.893,0.0654,0.039,0.614,0.453,0.0856,0.0358,70.903,0,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",261797,60,Hans Zimmer
+"A Time of Quiet Between the Storms / Harvester Attack (from ""Dune: Part Two"")",Harvester Attack,2iv8x12NQ6SgwswwCAHHBS,0.529,-14.919,0.476,0.05,0.000395,0.624,0.118,0.0969,119.964,1,"['german soundtrack', 'orchestral soundtrack', 'soundtrack']",220302,51,Hans Zimmer
+kinda smacks,kinda smacks,4cwi0Yd3pq1GfvHj7FLMdn,0.812,-5.164,0.71,0.0421,0.107,0.00424,0.076,0.97,138.041,1,"['alt z', 'indie electropop', 'modern alternative pop']",136602,57,Royal & the Serpent
+Bored,Bored,7HyJAC5Z0JDS7rq7gbK7EW,0.613,-3.57,0.805,0.0461,0.00467,8.14e-06,0.117,0.47,114.987,1,"['alabama indie', 'art pop', 'bubblegrunge', 'chamber pop', 'countrygaze', 'indie pop', 'indie rock']",175120,54,Waxahatchee
+Bored,Right Back to It,34rKqu2Xx9L27b9859LslA,0.656,-7.166,0.489,0.0277,0.175,0.000245,0.134,0.166,134.153,1,"['alabama indie', 'art pop', 'bubblegrunge', 'chamber pop', 'countrygaze', 'indie pop', 'indie rock']",273027,50,Waxahatchee
+Burn The Witch,Burn The Witch,4Ne4UbfqgXcBdIsYHjvR6y,0.706,-4.058,0.879,0.0396,0.00404,0.0829,0.0526,0.554,99.98,1,"['pixie', 'pop emo', 'pop punk']",175960,57,PVRIS
+system,system,0Tc7p0cKE8078NVGRDcDOX,0.608,-6.415,0.872,0.333,0.00239,0.00441,0.214,0.506,137.007,1,['ukg revival'],232240,55,salute
+Sonido Cósmico,Sonido Cósmico,55BCpfZp7sVgGBzBlGW5f0,0.578,-12.7,0.411,0.0393,0.95,0.916,0.113,0.249,130.94,1,[],223428,59,Hermanos Gutiérrez
+A Tu Manera,A Tu Manera,2500EpUpryOBJX0rO8fDuB,0.747,-7.775,0.577,0.0262,0.669,0.00511,0.121,0.501,96.996,0,"['corrido', 'corridos tumbados', 'musica mexicana', 'sad sierreno', 'sierreno']",261068,80,Junior H
+Deeper Well,Deeper Well,2lJn77IeZAP9cmv6DPXOrL,0.509,-7.843,0.518,0.0279,0.511,0.0,0.173,0.365,110.598,1,"['classic texas country', 'contemporary country', 'country dawn']",232133,79,Kacey Musgraves
+Sunday Service,Sunday Service,4mUlaHKx12PucR1PaInpik,0.851,-2.876,0.764,0.365,0.0888,0.0,0.163,0.535,153.019,1,['trap queen'],166581,46,Latto
+Sunday Service,Sunday Service,7kjfev3GML199rzPYAIC81,0.854,-3.13,0.757,0.451,0.068,0.0,0.129,0.534,153.061,1,['trap queen'],166581,35,Latto
+Sunday Service,Sunday Service - Acapella,4eYsBkKJBR0DV7RlLCKg0U,0.788,-4.541,0.647,0.527,0.713,0.0,0.796,0.747,76.66,0,['trap queen'],166581,29,Latto
+Sunday Service,Sunday Service - Acapella,7e9OOmUsHuMZ9vMAnMEZ1n,0.73,-4.838,0.668,0.801,0.717,0.0,0.761,0.638,84.643,1,['trap queen'],166581,24,Latto
+Sunday Service,Sunday Service - Instrumental,5HW1dc2JtBnU7eXV4aqO9Y,0.704,-6.22,0.846,0.182,0.000984,0.895,0.0462,0.168,76.521,1,['trap queen'],166581,25,Latto
+Stick Season (Forever),Northern Attitude,3KDNyhl9k5sFfk3TGr55L9,0.518,-8.135,0.634,0.047,0.125,4.16e-05,0.104,0.329,121.851,1,['pov: indie'],267256,69,Noah Kahan
+Stick Season (Forever),Stick Season,2b1fXPog9FFIIk550j5gPe,0.651,-6.867,0.499,0.0742,0.773,0.0,0.0982,0.812,117.068,1,['pov: indie'],182347,69,Noah Kahan
+Stick Season (Forever),All My Love,3SPyQLorNAVh3XFtFiay1A,0.657,-7.096,0.65,0.0541,0.347,0.0,0.097,0.433,116.028,1,['pov: indie'],251511,69,Noah Kahan
+Stick Season (Forever),She Calls Me Back,0027zf5idrflGmhXsvdVJr,0.75,-6.521,0.681,0.0363,0.0986,0.0,0.298,0.735,127.935,1,['pov: indie'],243816,68,Noah Kahan
+Stick Season (Forever),Come Over,4qiCVxm7PLSS9dypeYHiMk,0.628,-10.765,0.231,0.039,0.528,0.0,0.251,0.444,150.297,1,['pov: indie'],197821,67,Noah Kahan
+Stick Season (Forever),New Perspective,5IHq3x0UsDi7nHc3heKmix,0.687,-9.682,0.523,0.0409,0.286,1e-06,0.0836,0.48,156.536,1,['pov: indie'],256871,68,Noah Kahan
+Stick Season (Forever),"Everywhere, Everything",1k8Sf24sLluqTZNytSU6z9,0.477,-9.2,0.391,0.0324,0.393,0.0,0.138,0.29,179.671,1,['pov: indie'],257668,67,Noah Kahan
+Stick Season (Forever),Orange Juice,5P4q42ChGHOQvyfObwm725,0.649,-10.869,0.371,0.0367,0.491,6.66e-06,0.12,0.203,119.913,1,['pov: indie'],297103,67,Noah Kahan
+Stick Season (Forever),Strawberry Wine,0trNh7z2PADsWSPoblvp1i,0.45,-17.535,0.143,0.0307,0.925,0.000265,0.0967,0.25,102.878,1,['pov: indie'],285913,66,Noah Kahan
+Stick Season (Forever),Growing Sideways,7cgA19NSP6ddhI9uGFGsFU,0.469,-8.64,0.293,0.0332,0.72,0.0,0.0917,0.543,177.343,1,['pov: indie'],255144,66,Noah Kahan
+Stick Season (Forever),Halloween,1wPedbbr9AS2hs6MG9JN0z,0.573,-13.499,0.171,0.0761,0.756,0.0,0.126,0.359,160.023,1,['pov: indie'],235690,65,Noah Kahan
+Stick Season (Forever),Homesick,7ex2kOvffV4CCNrTWxNHui,0.502,-6.478,0.634,0.0404,0.0293,1.13e-05,0.314,0.41,170.26,1,['pov: indie'],194417,66,Noah Kahan
+Stick Season (Forever),Still,0TpXkiohXTxYoeRIrkJLD1,0.606,-12.402,0.178,0.0407,0.79,0.0,0.113,0.157,138.945,1,['pov: indie'],187173,65,Noah Kahan
+Stick Season (Forever),The View Between Villages,6o7GMQmyFOIBR032RRaK4W,0.321,-14.076,0.161,0.0403,0.842,0.000428,0.0715,0.0521,147.572,1,['pov: indie'],215342,65,Noah Kahan
+Stick Season (Forever),"Your Needs, My Needs",6CLdJKzGywcb1c3FqKCwQ6,0.383,-12.105,0.157,0.0381,0.403,7.3e-05,0.104,0.277,135.957,1,['pov: indie'],207880,65,Noah Kahan
+Stick Season (Forever),Dial Drunk,4hc72sJUDqVHBrpoqe3Zvr,0.694,-7.548,0.593,0.0306,0.1,0.0,0.113,0.642,112.051,1,['pov: indie'],213817,65,Noah Kahan
+Stick Season (Forever),Paul Revere,37g4Qve8bVINBrVImBp4Uz,0.707,-9.527,0.388,0.0338,0.562,0.0,0.113,0.479,107.931,1,['pov: indie'],213313,65,Noah Kahan
+Stick Season (Forever),No Complaints,0ktvdt4ZkzqCXvrTTFqWhZ,0.683,-11.001,0.223,0.0393,0.577,0.000762,0.0748,0.365,120.057,1,['pov: indie'],205432,65,Noah Kahan
+Stick Season (Forever),Call Your Mom,4CT9LponhzAsV6Oe0FRX4y,0.485,-12.008,0.225,0.0373,0.726,3.92e-06,0.114,0.179,172.12,1,['pov: indie'],278671,64,Noah Kahan
+Stick Season (Forever),You’re Gonna Go Far,6rlI2QIaVw5DmmQKp2mkhB,0.591,-9.663,0.356,0.0334,0.58,0.0,0.112,0.35,169.891,1,['pov: indie'],286369,65,Noah Kahan
+Stick Season (Forever),The View Between Villages - Extended,4VIyzZuHirAbRrQ0C1lA4q,0.369,-10.153,0.36,0.0507,0.707,0.00217,0.0835,0.1,152.918,1,['pov: indie'],292903,65,Noah Kahan
+Stick Season (Forever),Forever,0FlwhvrncUKrEAhzunmCKm,0.395,-10.855,0.254,0.037,0.723,0.0,0.122,0.235,94.78,1,['pov: indie'],268354,84,Noah Kahan
+Stick Season (Forever),Dial Drunk (with Post Malone),5TXbpmu45IS8x0YPiUF1jy,0.674,-7.1,0.614,0.0289,0.117,0.0,0.109,0.7,112.064,1,['pov: indie'],213817,70,Noah Kahan
+Stick Season (Forever),Call Your Mom (with Lizzy McAlpine),3guGAtyo4OMdTZzOshIugb,0.437,-11.373,0.237,0.0348,0.738,5.6e-05,0.116,0.179,171.936,1,['pov: indie'],278671,70,Noah Kahan
+Stick Season (Forever),She Calls Me Back (with Kacey Musgraves),0MpQPb1hrwk4dPiyWEGmer,0.748,-6.278,0.666,0.0387,0.0662,0.0,0.294,0.658,127.936,1,['pov: indie'],243962,69,Noah Kahan
+Stick Season (Forever),Northern Attitude (with Hozier),6pBeLF2GZS3NNwV4DBvtg5,0.475,-8.076,0.654,0.0588,0.123,4.03e-05,0.105,0.26,121.891,1,['pov: indie'],267256,69,Noah Kahan
+Stick Season (Forever),"Everywhere, Everything (with Gracie Abrams)",745JbQYxoYIegHzHTUxETp,0.412,-9.761,0.365,0.0357,0.569,0.0,0.133,0.305,179.656,1,['pov: indie'],257668,70,Noah Kahan
+Stick Season (Forever),Homesick (with Sam Fender),4L3Rud7r43lpC2NVJeSzSO,0.462,-6.448,0.632,0.0365,0.0227,3.05e-06,0.344,0.395,169.841,1,['pov: indie'],194417,68,Noah Kahan
+Stick Season (Forever),You’re Gonna Go Far (with Brandi Carlile),2U15ix0JMkQY8EsxneUfyL,0.555,-9.86,0.378,0.0317,0.584,0.0,0.111,0.362,169.913,1,['pov: indie'],286369,71,Noah Kahan
+Stick Season (Forever),Paul Revere (with Gregory Alan Isakov),6BTAzOm96NwuGXhfHqWYM4,0.677,-10.268,0.368,0.0332,0.593,3.24e-06,0.109,0.376,107.962,1,['pov: indie'],213313,72,Noah Kahan
+un,Gordo,0KcyU1JCY5W8WGuILa8MDv,0.682,-6.398,0.486,0.0998,0.642,0.0,0.231,0.934,163.888,0,"['colombian pop', 'latin pop', 'latin viral pop', 'reggaeton colombiano']",220831,69,Camilo
+un,No Se Vale,5Q1MSdJ56O9BxB6wIvjsXY,0.692,-5.162,0.679,0.0399,0.601,0.0,0.0946,0.928,159.652,0,"['colombian pop', 'latin pop', 'latin viral pop', 'reggaeton colombiano']",180495,70,Camilo
+un,PLIS,1regh1ryWna3MRTKu401uD,0.651,-6.494,0.585,0.0448,0.567,3.3e-06,0.0781,0.752,169.804,1,"['colombian pop', 'latin pop', 'latin viral pop', 'reggaeton colombiano']",222800,70,Camilo
+City Lights,City Lights,53RtHfvyr0f6yj1uLy5bxY,0.551,-4.627,0.704,0.569,0.505,0.0,0.0771,0.614,154.206,0,"['memphis hip hop', 'rap']",236999,68,NLE Choppa
+COMING HOME,Coming Home,2cJq3u0BRlsGFOYqP9KidJ,0.719,-3.693,0.799,0.0876,0.0853,0.0,0.0968,0.593,101.099,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",191301,68,USHER
+COMING HOME,Good Good,3jK1QRugwuAKAKOrtac7a2,0.744,-4.819,0.677,0.108,0.0388,0.0,0.106,0.57,140.991,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",247100,69,USHER
+COMING HOME,A-Town Girl,2FPn9y8gvvrp9gydZmGpvT,0.714,-5.164,0.728,0.154,0.0873,0.0,0.323,0.66,140.079,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",212535,66,USHER
+COMING HOME,Cold Blooded,1XY0fx2ZCNPrWYC3GNavRp,0.626,-6.209,0.559,0.0675,0.0503,1.26e-06,0.159,0.51,103.009,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",196534,64,USHER
+COMING HOME,Kissing Strangers,5brMixqQiQN4D60xmvrSts,0.729,-7.093,0.577,0.138,0.158,1.94e-05,0.11,0.67,164.931,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",179561,72,USHER
+COMING HOME,Keep On Dancin',52djc9NgBuA53Okyud2CfZ,0.68,-6.163,0.657,0.112,0.327,1.69e-06,0.111,0.377,143.935,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",188740,64,USHER
+COMING HOME,Risk It All - From the Original Motion Picture “The Color Purple”,6hKIFYVyCIy9A5Zb3005wX,0.512,-10.424,0.256,0.0293,0.893,0.0,0.124,0.214,88.021,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",201347,66,USHER
+COMING HOME,Bop,0V0aCHGKkF4DYLUN9qVKKj,0.476,-8.839,0.42,0.295,0.663,0.0,0.273,0.371,82.346,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",222978,63,USHER
+COMING HOME,Stone Kold Freak,5W17fw8CYexMj4XvpM512f,0.615,-3.823,0.858,0.0502,0.00114,3.83e-06,0.0945,0.631,170.032,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",214662,63,USHER
+COMING HOME,Ruin,6qltYwOOeBPILmT9qYuAYd,0.606,-6.74,0.57,0.177,0.0508,1.26e-06,0.124,0.314,195.825,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",181646,67,USHER
+COMING HOME,BIG,7N19KSnHQ0WedIsU38aUsw,0.68,-3.787,0.916,0.0452,0.0152,0.0,0.209,0.417,103.986,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",207845,61,USHER
+COMING HOME,On The Side,0vlKJXqCvW05Hb2efMix80,0.722,-5.158,0.62,0.143,0.143,0.0,0.135,0.517,93.984,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",183876,62,USHER
+COMING HOME,I Am The Party,1V4M6wZyVXdxbVDFncQRSj,0.535,-6.85,0.631,0.35,0.143,0.0,0.246,0.464,139.178,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",219464,61,USHER
+COMING HOME,I Love U,7keq4jvb3VhJPWUzQtK2nl,0.813,-3.866,0.588,0.0406,0.0377,0.0,0.0857,0.607,107.954,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",197740,61,USHER
+COMING HOME,Please U,0SMkyHDWI9vNOCuSAeplj5,0.752,-5.112,0.632,0.0399,0.103,0.0,0.157,0.934,139.999,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",178333,61,USHER
+COMING HOME,Luckiest Man,2GhDxI6ZVYt4cohYbTnyzc,0.606,-3.539,0.727,0.172,0.0996,0.0,0.164,0.71,143.75,1,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",201673,60,USHER
+COMING HOME,Margiela,01BaeOXz0uIKFV4eMFYEdv,0.669,-7.108,0.648,0.382,0.353,0.0,0.113,0.663,72.094,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",224526,59,USHER
+COMING HOME,Room In A Room,3CyKIKowUMXikHnY0X9Xnz,0.657,-6.916,0.657,0.0809,0.171,0.0,0.184,0.553,84.811,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",137918,59,USHER
+COMING HOME,One Of Them Ones,0RhVfLzcIHZHjMA1KVDiPb,0.673,-5.284,0.679,0.0368,0.031,0.0,0.114,0.261,90.043,0,"['atl hip hop', 'contemporary r&b', 'dance pop', 'pop', 'r&b', 'rap', 'south carolina hip hop', 'urban contemporary']",193598,60,USHER
+COMING HOME,Standing Next to You - USHER Remix,0VdJH5Y7LioqkkYoyUI2XX,0.661,-4.329,0.824,0.127,0.0513,0.0,0.381,0.743,105.993,0,['k-pop'],214760,70,Jung Kook
+Too Much,Too Much,36FZL9SzRh5BhtG1cUyGWr,0.53,-5.977,0.609,0.0625,0.233,7.75e-06,0.108,0.378,161.973,0,"['bedroom pop', 'indie pop', 'norwegian indie', 'pov: indie']",183473,75,girl in red
+Lonely Dancers,Lonely Dancers,0QctD9krtPbC8KBOK6hRfb,0.644,-4.165,0.829,0.0278,0.0537,0.0,0.185,0.684,95.992,1,"['bedroom pop', 'pop', 'pov: indie']",149027,75,Conan Gray
+Lonely Dancers,Never Ending Song,4V3KS34vOLFkh3tJSPLTXP,0.58,-6.514,0.797,0.0329,0.00521,4.22e-05,0.336,0.57,141.939,1,"['bedroom pop', 'pop', 'pov: indie']",155203,62,Conan Gray
+Lonely Dancers,Winner,4mDIHmlIhQnCD4pnxjIC4X,0.413,-4.875,0.497,0.0293,0.153,0.0,0.334,0.201,139.812,1,"['bedroom pop', 'pop', 'pov: indie']",217210,61,Conan Gray
+Lonely Dancers,Killing Me,1teyZxzjh6jgwUgjhKgcIP,0.665,-6.003,0.681,0.0425,0.021,0.0,0.455,0.701,137.855,0,"['bedroom pop', 'pop', 'pov: indie']",204993,61,Conan Gray
+Bulletproof,Bulletproof,6VpH2prT3NGiK5pnpG2L3J,0.444,-5.177,0.727,0.0394,0.0361,0.0,0.114,0.519,79.912,1,"['contemporary country', 'modern country pop']",183920,74,Nate Smith
+pretty,if u think i'm pretty,1ACA277B6f46DYCgZW8di3,0.535,-5.771,0.622,0.0593,0.541,0.0209,0.402,0.457,143.533,1,[],128206,74,Artemas
+pretty,shall we celebrate?,5xKHORmwcry4AsHMEfDE98,0.642,-2.733,0.821,0.0446,0.00957,0.0545,0.158,0.388,95.391,1,[],125850,51,Artemas
+pretty,ur special to me,2rYXXYRrP3qOOPkUsUTsal,0.421,-6.585,0.838,0.0427,0.00112,0.00559,0.271,0.243,172.047,1,[],114419,58,Artemas
+pretty,too slow,2MOQaM9ODPp76bJeVvzojM,0.576,-4.631,0.832,0.0304,0.0272,0.0,0.675,0.522,85.807,1,[],114663,52,Artemas
+pretty,like an angel,14K1dZ8zZzwfam9Qbqbdqr,0.612,-5.075,0.732,0.0379,0.0746,0.000131,0.102,0.492,90.568,1,[],111050,49,Artemas
+pretty,enemies,1CZyqNGZjFXzKE43WC2rjU,0.411,-9.718,0.408,0.0372,0.0557,0.00207,0.255,0.132,147.812,0,[],152635,48,Artemas
+pretty,cross my heart,1GnTBbaFtxNkHEjUsWEdNu,0.807,-10.756,0.462,0.201,0.0762,0.000718,0.205,0.229,132.408,1,[],146216,62,Artemas
+pretty,just want u to feel something,7sxz7iukZOZQI8gojX3tKH,0.262,-5.729,0.729,0.0566,0.346,0.00514,0.32,0.179,157.388,0,[],170152,55,Artemas
+pretty,please don't humble me,7jOvPQvd4RTZdTzJmlYA5m,0.496,-5.173,0.82,0.0562,0.55,0.0216,0.224,0.496,142.189,1,[],171588,49,Artemas
+pretty,breath away,1oic0Wedm3XeHxwaxmwO91,0.694,-6.522,0.712,0.0759,0.707,0.0202,0.263,0.233,146.015,0,[],166849,59,Artemas
+pretty,fucked up kinda dream,6XBC0YeyL43dDVjPSdWUEw,0.346,-5.003,0.884,0.347,0.14,0.00974,0.105,0.323,177.899,1,[],153034,48,Artemas
+pretty,alone...,38kXQnocdlQdIOSGbuRdhQ,0.496,-8.681,0.851,0.072,0.572,0.548,0.115,0.0372,127.063,0,[],114331,47,Artemas
+pretty,al pacino,5hCb1vHIt80VMTuBwWtEuJ,0.43,-8.429,0.511,0.0366,0.00894,5.92e-05,0.282,0.0459,149.813,1,[],144034,45,Artemas
+American Romance,Scared To Start,1JG16IozLHJ6PgFWHI8OLd,0.527,-11.258,0.551,0.0345,0.384,2.75e-06,0.403,0.443,148.035,1,[],159636,52,Michael Marcagi
+American Romance,American Romance,58FuySWxAxvMyzhjj7xJv1,0.597,-8.48,0.559,0.0281,0.513,2.35e-05,0.252,0.488,148.072,1,[],191579,50,Michael Marcagi
+American Romance,The Other Side,757QMYywhCdP7gMaTr9GJb,0.696,-9.976,0.47,0.0312,0.299,0.0,0.153,0.305,123.906,1,[],164227,47,Michael Marcagi
+American Romance,Savannah,2b6DFuUvORHIA9M3LTWDvr,0.61,-11.177,0.523,0.0257,0.336,1.98e-05,0.127,0.385,139.844,1,[],185343,49,Michael Marcagi
+American Romance,In The Light,0DkZi0It78PGI6Nn7toKwR,0.602,-14.364,0.359,0.0346,0.327,1.94e-05,0.107,0.319,88.038,1,[],195243,61,Michael Marcagi
+Dance Alone,Dance Alone,1XZy2eprbATl4AnL9Fpsw1,0.687,-4.756,0.651,0.0419,0.00296,0.26,0.0822,0.508,119.961,1,"['australian dance', 'australian pop', 'pop']",172246,78,Sia
+A Little Goes A Long Way,A Little Goes A Long Way,0RYfoseJ9hukZHeWb4wazs,0.588,-6.357,0.645,0.0265,0.411,0.0,0.0879,0.663,149.012,1,[],188849,44,The Castellows
+A Little Goes A Long Way,Heartline Hill,1bKmuDedollr94B4KvF1j2,0.601,-5.955,0.761,0.0281,0.00434,1.41e-06,0.151,0.88,116.005,1,[],166467,43,The Castellows
+A Little Goes A Long Way,The Part Where You Break My Heart,4pkprvIqJkarfS8GZ0oKty,0.603,-6.158,0.748,0.0257,0.0277,5.28e-06,0.142,0.724,133.993,1,[],207531,43,The Castellows
+A Little Goes A Long Way,No. 7 Road,45wpscavB0oEX1ghA7Hw7p,0.541,-6.172,0.711,0.03,0.328,2.44e-06,0.27,0.506,161.985,1,[],182532,39,The Castellows
+A Little Goes A Long Way,Cowboy Kind of Love,0ZWDipzWCRrSqaZZ9aUlEF,0.582,-7.025,0.562,0.0241,0.134,4.07e-06,0.246,0.583,92.056,1,[],183786,58,The Castellows
+A Little Goes A Long Way,Hurricane,4hZFGQ9KzFUIem8RQr9KAt,0.506,-7.417,0.586,0.0295,0.293,0.0,0.323,0.402,145.837,0,[],249625,39,The Castellows
+A Little Goes A Long Way,I Know It’ll Never End,7xRbA23CKCuAQzyWI0JiVb,0.577,-6.489,0.653,0.0278,0.515,1.35e-06,0.25,0.477,103.018,0,[],155307,38,The Castellows
+Butterfly Net (feat. Weyes Blood),Butterfly Net (feat. Weyes Blood),0NL61fJiDf07EAd2HzsNCW,0.575,-9.352,0.25,0.0276,0.718,3.98e-05,0.0776,0.167,138.005,0,"['art pop', 'escape room', 'indie pop', 'indietronica']",333167,63,Caroline Polachek
+BOZO,BOZO,1nQAabVphQawZXSNtaFKfK,0.813,-5.549,0.861,0.059,0.0934,2.76e-05,0.13,0.544,119.044,0,"['rap', 'viral rap']",148120,62,Kaliii
+VENUS,Can't Tame Her,1G1kKHczSz6Xqv5dCmtkL4,0.582,-4.311,0.893,0.101,0.0113,0.000441,0.047,0.524,182.029,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",187120,69,Zara Larsson
+VENUS,More Than This Was,6CwrlA656MPLMRFgZZsvuD,0.674,-7.892,0.484,0.0464,0.0315,1.55e-06,0.12,0.145,111.95,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",193856,63,Zara Larsson
+VENUS,On My Love,1ewzs8xG9P7wSZhpp8VCuy,0.492,-4.989,0.688,0.046,0.0724,0.0029,0.0881,0.316,123.069,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",222912,69,Zara Larsson
+VENUS,Ammunition,16gu3zjAEer6t6c8qxaltf,0.534,-6.489,0.585,0.0601,0.204,0.00274,0.0885,0.396,129.852,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",222489,68,Zara Larsson
+VENUS,None Of These Guys,4YxCwmfbo4FcAeaK0vFJFV,0.733,-5.721,0.637,0.264,0.213,0.0,0.0825,0.493,108.018,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",162447,64,Zara Larsson
+VENUS,You Love Who You Love,3bWHOxTJpHL6fyATpYFQXl,0.778,-3.927,0.714,0.0631,0.0257,2.82e-05,0.0523,0.43,128.036,1,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",185744,70,Zara Larsson
+VENUS,End Of Time,42od6nOeV32g5uNwz17xq5,0.58,-5.506,0.645,0.0428,0.0705,3.31e-05,0.0985,0.143,128.908,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",209803,61,Zara Larsson
+VENUS,Nothing,0Ad5NnoiNqgo21DAowasAO,0.535,-7.073,0.479,0.0328,0.0886,0.0,0.189,0.381,123.673,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",167447,59,Zara Larsson
+VENUS,Escape,10ky5LMbNGGXlHbfniwRmC,0.713,-4.821,0.748,0.0606,0.0135,3.97e-06,0.129,0.274,110.037,1,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",194727,60,Zara Larsson
+VENUS,Soundtrack,4CoavdV5PezJYz46loMF6q,0.623,-7.921,0.396,0.0365,0.885,6.08e-06,0.146,0.358,120.045,0,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",203100,58,Zara Larsson
+VENUS,Venus,1RaVANIegur4WaZTscvVS4,0.507,-4.761,0.695,0.0595,0.0093,2.87e-05,0.0962,0.0883,170.052,1,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",207612,71,Zara Larsson
+VENUS,The Healing,7pDWvRIbO3fDbLMpFjuEtP,0.585,-14.302,0.168,0.0546,0.898,0.0,0.364,0.371,95.136,1,"['pop', 'scandipop', 'swedish electropop', 'swedish pop']",190968,61,Zara Larsson
+What Now,Earth Sign,4SlhshDDZUnJCOaJ33KZAj,0.265,-5.011,0.874,0.0962,0.0451,8.57e-05,0.104,0.181,109.79,1,"['black americana', 'modern blues rock', 'neo soul']",218560,54,Brittany Howard
+What Now,I Don't,7Gzm2IS4zLi5W46dudWn7H,0.533,-9.336,0.608,0.0562,0.881,0.528,0.116,0.199,148.69,1,"['black americana', 'modern blues rock', 'neo soul']",202720,54,Brittany Howard
+What Now,What Now,1WAjkljaKkFILaxlsGlSfh,0.751,-4.686,0.93,0.0775,0.131,0.00197,0.0975,0.667,99.946,1,"['black americana', 'modern blues rock', 'neo soul']",226680,56,Brittany Howard
+What Now,Red Flags,407FU0CLho5qSOaEaPx7QU,0.608,-7.467,0.679,0.11,0.175,0.0267,0.103,0.338,119.943,0,"['black americana', 'modern blues rock', 'neo soul']",267093,53,Brittany Howard
+What Now,To Be Still,6AvISz639vIJ2CKOi5xfZm,0.563,-12.265,0.223,0.04,0.974,0.000385,0.108,0.22,120.066,1,"['black americana', 'modern blues rock', 'neo soul']",147773,52,Brittany Howard
+What Now,Interlude,5fg3eL4yInuOQ6HkZTXxZP,0.331,-22.789,0.421,0.0561,0.864,0.00854,0.247,0.395,145.217,0,"['black americana', 'modern blues rock', 'neo soul']",38067,51,Brittany Howard
+What Now,Another Day,300VBRNOhIfG3A5w4n9Iqa,0.638,-7.554,0.828,0.185,0.288,2.85e-06,0.14,0.47,130.13,0,"['black americana', 'modern blues rock', 'neo soul']",134227,51,Brittany Howard
+What Now,Prove It To You,0w9eE1YhhHG4pTGK2eaWhs,0.708,-7.009,0.714,0.0664,0.00652,0.0406,0.0903,0.268,129.872,0,"['black americana', 'modern blues rock', 'neo soul']",200707,53,Brittany Howard
+What Now,Samson,48AkypfLAIJVsCSo10HFgW,0.496,-13.133,0.351,0.0515,0.952,0.0505,0.107,0.19,114.617,1,"['black americana', 'modern blues rock', 'neo soul']",317387,51,Brittany Howard
+What Now,Patience,6WFx6lk1sVDDrq9il4goNl,0.619,-6.461,0.644,0.0491,0.443,1.63e-05,0.152,0.484,125.993,0,"['black americana', 'modern blues rock', 'neo soul']",196000,50,Brittany Howard
+What Now,Power To Undo,37u7C5ru19nuE4VWvYpL0B,0.617,-5.854,0.827,0.05,0.139,0.0,0.435,0.738,111.468,1,"['black americana', 'modern blues rock', 'neo soul']",170293,50,Brittany Howard
+What Now,Every Color In Blue,4q5Zm3xASiLAeVyUKeVRuG,0.47,-6.246,0.769,0.111,0.488,0.0475,0.12,0.312,81.607,1,"['black americana', 'modern blues rock', 'neo soul']",186933,49,Brittany Howard
+Lonely Day - Spotify Singles,Lonely Day - Spotify Singles,2bmGjqYsvXVTt1CRfUicIH,0.446,-7.097,0.395,0.0289,0.717,2.69e-06,0.0964,0.116,109.89,0,[],156000,53,Amira Elfeky
+Club Shy,4eva,2TxbtBLtb1SW0E4LCI8CKu,0.743,-4.206,0.921,0.029,0.00473,0.029,0.235,0.96,127.015,0,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",140933,58,Shygirl
+Club Shy,f@k€,0VP8YCIi6iy7gcEhdfRdNH,0.738,-4.165,0.954,0.0504,0.00925,0.277,0.117,0.926,127.998,1,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",107250,55,Shygirl
+Club Shy,mute,15vgvl0Hd3WI8zD7KrhmQ0,0.768,-5.358,0.913,0.0377,0.00142,0.716,0.0744,0.828,123.986,0,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",148187,55,Shygirl
+Club Shy,tell me,2vVayczGZFl1bvcLtSPRzo,0.698,-5.922,0.751,0.0314,0.0164,0.0145,0.109,0.433,138.004,0,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",163533,54,Shygirl
+Club Shy,mr useless,2IHoCwStzXdD8cYwaHzKlQ,0.697,-4.152,0.943,0.0402,0.00177,0.00738,0.214,0.502,131.997,1,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",149507,56,Shygirl
+Club Shy,thicc,6KiMTXhMNHO05AzOV6W7ir,0.652,-4.907,0.824,0.0338,0.00709,0.0769,0.223,0.527,129.988,1,"['alternative r&b', 'art pop', 'electra', 'escape room', 'grimewave', 'hyperpop']",222682,54,Shygirl
+Be Quiet and Drive (Far Away) – Spotify Singles,Be Quiet and Drive (Far Away) – Spotify Singles,2SprbOeFdglaLgZoCcytuu,0.469,-4.899,0.912,0.0467,8.6e-05,0.892,0.0682,0.636,82.522,1,"['grave wave', 'metropopolis', 'noise pop', 'noise rock']",187189,59,HEALTH
+Dolido Pero No Arrepentido,Enculado,3RauwC9sLKjxVN7uNw0vAH,0.742,-5.939,0.599,0.0369,0.0747,8.39e-06,0.168,0.823,125.13,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",147878,78,Fuerza Regida
+Dolido Pero No Arrepentido,Brillarosa,2BMlaVJaHDGd3ODSyrB2VK,0.771,-5.841,0.782,0.0341,0.305,1.25e-06,0.114,0.839,125.027,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",169588,79,Fuerza Regida
+Dolido Pero No Arrepentido,TÚ NAME,3FqUPvubYeRCMsdJ02QyZR,0.76,-5.083,0.747,0.0282,0.0675,2.73e-06,0.309,0.884,128.912,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",152079,78,Fuerza Regida
+Dolido Pero No Arrepentido,OYE,5D0N7a6vursEiO2jAC7dAF,0.681,-5.293,0.882,0.0403,0.0187,0.0,0.21,0.731,119.978,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",161164,75,Fuerza Regida
+Dolido Pero No Arrepentido,Falsa,3N5fHogY7kxVNrD7icdzXY,0.753,-4.986,0.828,0.0324,0.0207,3.3e-05,0.248,0.737,124.99,0,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",156298,75,Fuerza Regida
+Dolido Pero No Arrepentido,PXTXS,4QF7oh4M4et8li0TCLQlMW,0.61,-6.176,0.505,0.0361,0.421,0.0,0.0912,0.667,89.922,1,"['corrido', 'corridos tumbados', 'sad sierreno', 'sierreno']",209045,74,Fuerza Regida

@@ -1,0 +1,237 @@
+---
+title: "Spotistat"
+author: "Dustin Sumarli"
+date: "2024-03-07"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = F)
+raw_data <- read.csv("CombinedData2.csv")
+colnames(raw_data)[colnames(raw_data) == "Duration..ms."] <- "Duration"
+library(corrplot)
+library(dplyr)
+library(knitr)
+library(glmnet)
+library(ggplot2)
+library(ISLR)
+library(knitr)
+library(printr)
+library(leaps)
+```
+
+- n = 580 tracks in the dataset (~ 100 albums)
+- 12 predictor variables  = Danceability, Loudness, Energy, Speechiness, Acousticness, Instrumentalness, Liveness, Valence, Tempo, Mode, Duration (ms), and Popularity
+- Mode is categorical. All others are quantitative variables.
+- 2 categorical identifier variables = Track and Track ID
+
+# Question 1. Can you predict a song’s popularity given some metrics of that song?
+
+### How correlated are the variables with each other?
+```{r, out.height="50%", out.width="50%"}
+# Correlation Matrix Code - Dustin
+#library(corrplot)
+cor_matrix <- cor(raw_data[, c("Danceability", "Loudness", "Energy", "Speechiness", "Acousticness", "Instrumentalness", "Liveness", "Valence", "Tempo", "Duration", "Popularity")])
+corrplot(cor_matrix, method = "circle", type = "upper", tl.col = "black", tl.srt = 45)
+```
+
+
+```{r, eval = F}
+# Multicollinearity Code - Dustin
+corr_cutoff = 0.7
+high_corr <- which(abs(cor_matrix) > 0.7 & cor_matrix < 1, arr.ind = TRUE)
+
+# Print out the correlations and corresponding variable pairs
+for (i in 1:nrow(high_corr)) {
+  var1 <- rownames(cor_matrix)[high_corr[i, 1]]
+  var2 <- colnames(cor_matrix)[high_corr[i, 2]]
+  correlation <- cor_matrix[high_corr[i, 1], high_corr[i, 2]]
+  cat(sprintf("Correlation between %s and %s: %.2f\n", var1, var2, correlation))
+}
+```
+Since Loudness and Energy are highly correlated at R = 0.76, we choose one of them (Loudness) for our model to prevent multicollinearity effects. Inspecting their variance inflation factor (VIF - not shown) also shows that they have the highest VIF among all variables.
+
+### Preliminary Models
+
+LINEAR REGRESSION
+
+Let's look an approach using ordinary least squares (OLS) linear model. To aid interpretation, we:
+- log-transform Popularity to get reduce the left-skew (most songs have low popularity)
+- standardize the predictor continuous variables to interpret coefficients
+- select the best subset of continous predictors with step-wise selection
+```{r, results='hide'}
+# Model summary, not shown - Dustin
+# Standardize predictor variables
+standardize <- function(x) {
+  return((x - mean(x)) / sd(x))
+}
+
+# Apply the standardization to the relevant predictor variables
+raw_data_standardized <- raw_data %>%
+  mutate(
+    Danceability = standardize(Danceability),
+    Loudness = standardize(Loudness),
+    Speechiness = standardize(Speechiness),
+    Acousticness = standardize(Acousticness),
+    Instrumentalness = standardize(Instrumentalness),
+    Liveness = standardize(Liveness),
+    Valence = standardize(Valence),
+    Tempo = standardize(Tempo),
+    Duration = standardize(Duration)
+  )
+
+# Fit a linear regression model with standardized predictors
+naive_model <- step(lm(log(Popularity + 1) ~ Danceability + Loudness + Speechiness + Acousticness + Instrumentalness + Liveness + Valence + Tempo + Duration, data = raw_data_standardized),trace = 0)
+
+summary(naive_model)
+```
+```{r, out.width = "50%", out.width="50%"}
+# Check OLS assumptions
+plot(naive_model, which = c(1,2))
+```
+
+We get an adjusted $R^2=0.1068$ and Akaike information criterion $(AIC)=578.22$ with the equation
+
+\begin{align*}
+\ln(\text{Estimated Popularity}) &\approx 2.852 + 0.42 \cdot \text{Danceability} +0.387 \cdot \text{Loudness} \\
+&+ -0.239 \cdot \text{Speechiness}+0.133\cdot \text{Acousticness}\\
+&+ 0.161 \cdot \text{Liveness}-0.307 \cdot \text{Valence} + 0.157 \cdot \text{Duration}
+\end{align*}
+However, we see that the error is not normally distributed in the QQ-plot, especially around the upper tails, and suggests that an assumption of linear model may be inappropriate.
+
+LOGISTIC REGRESSION
+
+Let's repeat the steps with a logistic regression. We transform popularity into a binary variable where Popularity values $\geq 50$ are "Popular", otherwise is it "Not Popular".
+```{r, results='hide'}
+# Create a new binary variable "Popular" based on "Popularity"
+raw_data <- raw_data %>%
+  mutate(Popular = as.factor(ifelse(Popularity >= 50, 1, 0)))
+
+# Fit logistic regression model
+logistic_model <- lm(Popularity ~Album + Danceability + Loudness + Acousticness, data = raw_data)
+
+final_logistic_model <- step(logistic_model, dir="both", k=2) 
+
+
+
+
+# Summarize the logistic regression model
+summary(final_logistic_model)
+```
+
+
+
+This model has the following regression equation
+\[ P(\text{{Popular}} = 1) = \frac{1}{1 + e^{-(\beta_0 + \vec{\beta}\mathbf{X})}} \]
+where X contains Danceability, Loudness, Speechiness, Liveness, Valence, Tempo, Duration. In this case, we don't care about normally-distributed residuals, however, but we find that the AIC is 766.93, which is worse than the naive model previously shown and suggests that it does not perform well.
+
+To find potentially better predictors, lets look at the statistical properties of Popularity in our dataset.
+
+### Best Model
+
+What are the properties of popularity?
+```{r, results='hide'}
+# Transformed dataset (no albums with only 1 track) - Dustin
+#library(dplyr)
+#library(knitr)
+album_track_counts <- raw_data %>%
+  group_by(Album) %>%
+  summarize(Track_Count = n())
+
+# Identify albums with more than one track
+albums_multiple_tracks <- album_track_counts %>%
+  filter(Track_Count > 1)
+
+# Filter the original data to include only albums with more than one track
+clean_albums <- raw_data %>%
+  filter(Album %in% albums_multiple_tracks$Album)
+
+# Calculate the standard deviation of popularity within each album
+album_std_dev <- clean_albums %>%
+  group_by(Album) %>%
+  summarize(`Standard Deviation of Popularity` = sd(Popularity))
+
+# Output the results for the top 5 albums with the highest standard deviation
+top5_albums <- album_std_dev %>%
+  arrange(desc(`Standard Deviation of Popularity`)) %>%
+  head(5)
+
+# Print the results
+kable(top5_albums, format = "markdown")
+
+# Potential Outlier Album (highest variance)
+raw_data[raw_data$Album == "TEXAS HOLD 'EM",][c('Track','Artist','Popularity')]
+```
+
+```{r,fig.dim=c(8, 6)*0.75}
+# Stdev of popularity by album - Dustin
+#library(dplyr)
+# Bin the standard deviations into 5 groups
+album_std_dev <- album_std_dev %>%
+  mutate(`StdDev Bins` = cut(`Standard Deviation of Popularity`, breaks = 5))
+
+# Count the number of albums in each bin
+album_count <- album_std_dev %>%
+  group_by(`StdDev Bins`) %>%
+  summarize(Album_Count = n_distinct(Album))
+
+# Create a boxplot
+ggplot(album_count, aes(x = `StdDev Bins`, y = Album_Count, fill = `StdDev Bins`)) +
+  geom_bar(stat = "identity") +
+  labs(title = "Standard Deviation of Popularity by Album",
+       x = "Standard Deviation of Popularity Within an Album", y = "Number of Albums") +
+  theme_minimal()
+```
+We see actually find that the popularity of tracks within the same album tends to be the same. This suggests that popularity is clustered by album.
+
+```{r, results='hide'}
+# Fit a linear regression model
+final_model <- lm(Popularity ~ Album, data = clean_albums)
+
+# logistic version
+# final_model <- glm(Popular ~ Album, data = clean_albums, family="binomial")
+# Summarize the regression model
+summary(final_model)
+```
+
+
+```{r, eval=FALSE}
+# Final Model Testing, not shown - Dustin
+plot(final_model, which = c(1,2,3,4,5))
+
+# Dua Lipa Training Season example
+predict(final_model, newdata = data.frame(Album = "Training Season"))
+```
+In fact, if we consider Album as a categorical variable we find that popularity is predicted with adjusted $R^2=0.9793$. In other words, given the track "Training Season" by Dua Lipa and that we (only) know that it is from the album "Training Season", then our regression predicts that it has popularity $73.5$, which is close to the actual popularity of $89$. Notably, this is done by simply changing the intercept, i.e.
+$$\text{Popularity} = \beta_0 + \beta_1 \cdot \text{Album}_1+ \beta_2\cdot \text{Album}_2 + \dots + \beta_n \cdot \text{Album}_n + \beta_{n+1}Loudness + \beta_{n+2}Danceability,$$ where $n$ is the number of Albums (roughly 50).
+
+Thus, our analysis suggests that a musician should focus on increasing danceability and loudness, and decreasing valence and speechiness because they have the largest coefficient magnitudes in the linear regression. However, making 1 popular track should be enough to boost their whole album as the popularity of a single track is highly predictive of the popularity of other tracks in that album.
+
+
+```{r}
+# Load the dplyr package
+library(dplyr)
+library(caret)
+library(rpart)
+
+# Group by 'group' and sample one observation from each group
+testing_data <- clean_albums %>%
+  group_by(Album) %>%
+  sample_n(size = 1) %>%
+  ungroup()
+
+# View the new dataset
+updated_data <- clean_albums %>%
+  anti_join(testing_data, by = "Track_ID")
+
+print(updated_data)
+print(testing_data)
+
+test_model = lm(formula = Popularity ~ Album + Danceability + Loudness, data = updated_data)
+
+predictions <- predict(test_model, newdata = testing_data)
+
+accuracy <- sqrt(mean((testing_data$Popularity - predictions)^2)) # Root Mean Squared Error (RMSE)
+
+print(accuracy)
+```

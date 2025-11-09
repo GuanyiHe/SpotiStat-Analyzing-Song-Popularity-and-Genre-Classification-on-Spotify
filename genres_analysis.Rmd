@@ -1,0 +1,221 @@
+---
+title: "Final Project"
+output: pdf_document
+date: "2024-02-23"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(warning = FALSE, message = FALSE, error = FALSE)
+```
+
+```{r load_packages}
+library(readxl)
+library(readr)
+library(tidyverse)
+library(tidyr)
+library(tibble)
+library(dplyr)
+library(class)
+library(caret)
+```
+
+Load the dataset:
+```{r}
+raw_data <- read_csv("CombinedData2.csv")
+```
+Look at the popular tracks in this genre:
+```{r }
+raw_data %>%  
+  select(Track, Artist, Popularity) %>%
+  arrange(desc(Popularity)) %>%
+  slice_head(n=20) %>%
+  knitr::kable()
+```
+
+Look at the popular albums in this genre:
+```{r }
+raw_data %>%  
+  select(Album, Artist, Popularity) %>%
+  group_by(Album, Artist) %>%
+  reframe(avg_popularity = mean(Popularity), number_of_songs = n()) %>%
+  arrange(desc(avg_popularity)) %>%
+  slice_head(n=20) %>%
+  knitr::kable()
+```
+```{r }
+raw_data %>%  
+  select(Album, Artist, Popularity) %>%
+  group_by(Album) %>%
+  reframe(avg_popularity = mean(Popularity), number_of_songs = n()) %>%
+  arrange(desc(avg_popularity)) %>%
+  slice_head(n=20) %>%
+  knitr::kable()
+```
+
+```{r }
+raw_data %>%  
+  filter(Album=="Shiver")
+```
+
+Look at the popular artists in this genre:
+```{r }
+raw_data %>%  
+  group_by(Artist) %>%
+  reframe(avg_popularity = mean(Popularity), number_of_songs = n()) %>%
+  arrange(desc(avg_popularity)) %>%
+  slice_head(n=20) %>%
+  knitr::kable()
+```
+
+Separate genres for each song into different rows:
+```{r }
+genres_separated_data <- separate_rows(raw_data, Genres, sep = ",", convert = FALSE)
+```
+
+```{r }
+genres_separated_data %>%  
+  filter(Album=="Shiver")
+```
+
+Remove unimportant characters:
+```{r }
+genres_separated_data$Genres <- gsub("\\[", "", as.character(genres_separated_data$Genres))
+genres_separated_data$Genres <- gsub("\\]", "", as.character(genres_separated_data$Genres))
+genres_separated_data$Genres <- gsub("\\'", "", as.character(genres_separated_data$Genres))
+```
+
+Separate words in one genre into different rows:
+```{r }
+genres_words_separated <- separate_rows(genres_separated_data, Genres, sep = " ", convert = FALSE)
+genres_words_separated$Genres <- gsub("'", "", as.character(genres_words_separated$Genres))
+```
+
+Look at the most popular genres:
+```{r}
+genres_words_separated %>% 
+  group_by(Genres) %>%
+  summarise(avg_popularity = mean(Popularity), num = n()) %>%
+  filter(num > 3) %>%
+  arrange(desc(avg_popularity)) %>%
+  slice_head(n=20) 
+```
+
+Look at the most frequently appeared words contained in the genres column:
+```{r}
+genres_words_separated %>% 
+  group_by(Genres) %>%
+  summarise(avg_popularity = mean(Popularity), num = n()) %>%
+  arrange(desc(num)) %>%
+  slice_head(n=30) 
+```
+
+Based on the table above, we can determine the top 12 most frequently appeared genres in this data set:
+```{r }
+tibble(
+  Genres = c("pop", "indie", "rock", "hip hop", "rap", "r&b", "soundtrack", "dance", "alternative", "latin", "trap", "country"),
+  count = c(451, 200, 146, 122, 113, 107, 81, 74, 68, 51, 48, 46),
+  average_popularity = c(40.492239, 36.475000, 32.315068, 37.147541, 39.106195, 39.018692, 4.111111, 59.702703, 23.808824, 50.156863, 16.166667, 11.152174)
+) %>% knitr::kable()
+```
+
+Filter only rows with relevant (top) genres:
+```{r }
+genres_separated_data$Genres[grepl("pop", genres_separated_data$Genres)] <- "pop"
+genres_separated_data$Genres[grepl("indie", genres_separated_data$Genres)] <- "indie"
+genres_separated_data$Genres[grepl("rock", genres_separated_data$Genres)] <- "rock"
+genres_separated_data$Genres[grepl("hip hop", genres_separated_data$Genres)] <- "hip hop"
+genres_separated_data$Genres[grepl("\\brap\\b", genres_separated_data$Genres)] <- "rap"
+genres_separated_data$Genres[grepl("r&b", genres_separated_data$Genres)] <- "r&b"
+genres_separated_data$Genres[grepl("soundtrack", genres_separated_data$Genres)] <- "soundtrack"
+genres_separated_data$Genres[grepl("dance", genres_separated_data$Genres)] <- "dance"
+genres_separated_data$Genres[grepl("alternative", genres_separated_data$Genres)] <- "alternative"
+genres_separated_data$Genres[grepl("latin", genres_separated_data$Genres)] <- "latin"
+genres_separated_data$Genres[grepl("\\btrap\\b", genres_separated_data$Genres)] <- "trap"
+genres_separated_data$Genres[grepl("country", genres_separated_data$Genres)] <- "country"
+```
+```{r }
+filtered_genres <- genres_separated_data %>% 
+  filter(grepl('pop|indie|rock|hip hop|\\brap\\b|r&b|soundtrack|dance|alternative|latin|\\btrap\\b|country', Genres))
+```
+
+Group by genres:
+```{r}
+filtered_genres %>%
+  group_by(Genres) %>%
+  summarise(avg_popularity = mean(Popularity), num = n()) %>%
+  arrange(desc(num)) %>%
+  slice_head(n=15)
+```
+
+```{r }
+filtered_genres %>% distinct() %>% filter(Genres=="dance")
+```
+
+
+```{r }
+filtered_genres %>% slice_head(n=10)
+```
+
+Look at the characteristics of the top 12 genres in this data:
+```{r }
+filtered_genres %>% 
+  group_by(Genres) %>%
+  summarise(avg_popularity = mean(Popularity), avg_danceability = mean(Danceability), avg_loudness = mean(Loudness),
+            avg_energy = mean(Energy), avg_speechiness = mean(Speechiness), avg_acousticness = mean(Acousticness), 
+            avg_instrumentalness = mean(Instrumentalness), avg_liveness = mean(Liveness), avg_valence = mean(Valence), 
+            avg_tempo = mean(Tempo), avg_mode = mean(Mode), avg_duration = mean(`Duration (ms)`)) %>%
+  arrange(desc(avg_popularity)) %>% knitr::kable()
+```
+
+
+```{r }
+knn_data <- subset(filtered_genres, select = -c(Album,Track,Track_ID,Artist) )
+knn_data <- knn_data %>% relocate(Genres, .after = last_col())
+```
+```{r }
+knn_data[,-13] <- scale(knn_data[,-13])
+```
+```{r }
+validationIndex <- createDataPartition(knn_data$Genres, p=0.70, list=FALSE)
+
+train <- knn_data[validationIndex,] # 70% of data to training
+test <- knn_data[-validationIndex,] # remaining 30% for test
+```
+
+```{r}
+set.seed(1)
+control <-  trainControl(method="repeatedcv", number=30, repeats=10)
+
+fit <- train(Genres~., data=train, method="knn", tuneLength = 30, trControl = control)
+fit
+```
+```{r }
+plot(fit)
+```
+
+```{r }
+initial_k <- sqrt(NROW(knn_data))
+initial_k
+```
+```{r }
+set.seed(1)
+knn.1 <- knn(train=train[,-13], test=test[,-13], cl=train$Genres, k=floor(initial_k))
+knn.2 <- knn(train=train[,-13], test=test[,-13], cl=train$Genres, k=ceiling(initial_k))
+```
+```{r}
+set.seed(1)
+cf.1 <- confusionMatrix(as.factor(test$Genres), knn.1) 
+cf.1
+```
+```{r}
+set.seed(1)
+cf.2 <- confusionMatrix(as.factor(test$Genres), knn.2) # 
+cf.2
+```
+```{r }
+set.seed(1)
+knn <- knn(train=train[,-13], test=test[,-13], cl=train$Genres, k=5)
+cf <- confusionMatrix(as.factor(test$Genres), knn) 
+cf
+```
+      
